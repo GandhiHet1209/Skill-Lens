@@ -1,0 +1,6 @@
+{
+  "name": "Skill-Lens",
+  "description": "Professional AI Career Intelligence & Resume Optimization Platform",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
