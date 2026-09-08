@@ -50,6 +50,9 @@ export const RecommendationsList: React.FC<RecommendationsListProps> = ({
             >
               <Wand2 className="w-3.5 h-3.5" />
               <span>⚡ Auto-Apply All Fixes</span>
+              <span className="text-[9px] px-1.5 py-0.5 rounded bg-slate-950/20 font-black tracking-wider uppercase border border-slate-950/20">
+                BETA
+              </span>
               <ArrowRight className="w-3.5 h-3.5" />
             </button>
           )}
@@ -68,9 +71,14 @@ export const RecommendationsList: React.FC<RecommendationsListProps> = ({
               <Wand2 className="w-4 h-4" />
             </div>
             <div>
-              <h4 className="text-xs font-bold text-slate-900 dark:text-white uppercase tracking-wider">
-                Don't Want to Manually Edit Everything?
-              </h4>
+              <div className="flex items-center gap-2">
+                <h4 className="text-xs font-bold text-slate-900 dark:text-white uppercase tracking-wider">
+                  Don't Want to Manually Edit Everything?
+                </h4>
+                <span className="text-[9px] px-1.5 py-0.5 rounded bg-amber-500/20 text-amber-700 dark:text-amber-300 font-black tracking-wider uppercase border border-amber-500/30">
+                  BETA
+                </span>
+              </div>
               <p className="text-xs text-slate-600 dark:text-slate-300 mt-0.5">
                 Our AI optimization engine can automatically implement these fixes, metrics, and verb upgrades directly into your resume template.
               </p>
@@ -82,6 +90,9 @@ export const RecommendationsList: React.FC<RecommendationsListProps> = ({
             className="w-full sm:w-auto bg-[#0071e3] hover:bg-[#0077ed] text-white text-xs font-bold px-4 py-2.5 rounded-xl transition-all shadow-md shadow-blue-500/20 shrink-0 flex items-center justify-center gap-1.5"
           >
             <span>View Optimized Resume</span>
+            <span className="text-[9px] px-1.5 py-0.5 rounded bg-white/20 text-white font-black tracking-wider uppercase">
+              BETA
+            </span>
             <ArrowRight className="w-3.5 h-3.5" />
           </button>
         </div>

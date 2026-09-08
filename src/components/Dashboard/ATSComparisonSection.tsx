@@ -206,6 +206,9 @@ export const ATSComparisonSection: React.FC<ATSComparisonSectionProps> = ({
                 >
                   <Wand2 className="w-3.5 h-3.5" />
                   <span>Generate ATS-Optimized Resume</span>
+                  <span className="text-[9px] px-1.5 py-0.5 rounded bg-white/20 text-white font-black tracking-wider uppercase">
+                    BETA
+                  </span>
                   <ArrowRight className="w-3.5 h-3.5" />
                 </button>
               </div>

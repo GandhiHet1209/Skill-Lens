@@ -265,7 +265,7 @@ export function generateOptimizedResumePdf(optimized: import('../types/resume').
   doc.setFontSize(22);
   doc.setTextColor(15, 23, 42); // slate-900
   doc.text(optimized.candidateName || 'Alex Morgan', pageWidth / 2, y, { align: 'center' });
-  y += 7;
+  y += 7.5;
 
   // Target Title
   if (optimized.targetTitle) {
@@ -273,7 +273,7 @@ export function generateOptimizedResumePdf(optimized: import('../types/resume').
     doc.setFontSize(11);
     doc.setTextColor(0, 113, 227); // #0071e3 primary
     doc.text(optimized.targetTitle.toUpperCase(), pageWidth / 2, y, { align: 'center' });
-    y += 5.5;
+    y += 6;
   }
 
   // Contact Info Line
@@ -290,30 +290,30 @@ export function generateOptimizedResumePdf(optimized: import('../types/resume').
     doc.setFontSize(9);
     doc.setTextColor(71, 85, 105); // slate-600
     doc.text(contactParts.join('  •  '), pageWidth / 2, y, { align: 'center' });
-    y += 7;
+    y += 7.5;
   }
 
   // Decorative Accent Line
   doc.setDrawColor(203, 213, 225); // slate-300
   doc.setLineWidth(0.5);
   doc.line(margin, y, pageWidth - margin, y);
-  y += 6;
+  y += 7;
 
   // Helper for Section Headings
   const renderSectionHeader = (title: string) => {
-    checkPageBreak(14);
+    checkPageBreak(15);
     doc.setFont('helvetica', 'bold');
     doc.setFontSize(11);
     doc.setTextColor(15, 23, 42);
     doc.text(title.toUpperCase(), margin, y);
-    y += 2;
+    y += 2.5;
     doc.setDrawColor(0, 113, 227);
     doc.setLineWidth(0.75);
     doc.line(margin, y, margin + 28, y);
     doc.setDrawColor(226, 232, 240);
     doc.setLineWidth(0.3);
     doc.line(margin + 28, y, pageWidth - margin, y);
-    y += 5;
+    y += 6;
   };
 
   // 2. EXECUTIVE SUMMARY
@@ -324,7 +324,7 @@ export function generateOptimizedResumePdf(optimized: import('../types/resume').
     doc.setTextColor(30, 41, 59); // slate-800
     const summaryLines = doc.splitTextToSize(optimized.summary, contentWidth);
     doc.text(summaryLines, margin, y);
-    y += summaryLines.length * 4.5 + 4;
+    y += summaryLines.length * 4.6 + 4.5;
   }
 
   // 3. SKILLS CATEGORIES
@@ -347,17 +347,17 @@ export function generateOptimizedResumePdf(optimized: import('../types/resume').
       
       if (skillLines.length === 1) {
         doc.text(skillLines[0], margin + labelWidth, y);
-        y += 5;
+        y += 5.2;
       } else {
         doc.text(skillLines[0], margin + labelWidth, y);
-        y += 4.5;
+        y += 4.6;
         for (let i = 1; i < skillLines.length; i++) {
           doc.text(skillLines[i], margin + 4, y);
-          y += 4.5;
+          y += 4.6;
         }
       }
     });
-    y += 3;
+    y += 3.5;
   }
 
   // 4. PROFESSIONAL EXPERIENCE
@@ -365,7 +365,7 @@ export function generateOptimizedResumePdf(optimized: import('../types/resume').
     renderSectionHeader('Work Experience');
     
     optimized.experience.forEach((exp) => {
-      checkPageBreak(20);
+      checkPageBreak(22);
       
       // Role & Period
       doc.setFont('helvetica', 'bold');
@@ -377,7 +377,7 @@ export function generateOptimizedResumePdf(optimized: import('../types/resume').
       doc.setFontSize(9.5);
       doc.setTextColor(71, 85, 105);
       doc.text(exp.period, pageWidth - margin, y, { align: 'right' });
-      y += 4.5;
+      y += 4.8;
 
       // Company & Location
       doc.setFont('helvetica', 'italic');
@@ -391,7 +391,7 @@ export function generateOptimizedResumePdf(optimized: import('../types/resume').
         doc.setTextColor(100, 116, 139);
         doc.text(exp.location, pageWidth - margin, y, { align: 'right' });
       }
-      y += 5;
+      y += 5.5;
 
       // Bullets
       exp.bullets.forEach((bullet) => {
@@ -404,10 +404,10 @@ export function generateOptimizedResumePdf(optimized: import('../types/resume').
         doc.text('•', margin + 2, y);
         const bulletLines = doc.splitTextToSize(bullet, contentWidth - 7);
         doc.text(bulletLines, margin + 6, y);
-        y += bulletLines.length * 4.2 + 1.5;
+        y += bulletLines.length * 4.4 + 2.2;
       });
 
-      y += 3;
+      y += 4;
     });
   }
 
@@ -416,7 +416,7 @@ export function generateOptimizedResumePdf(optimized: import('../types/resume').
     renderSectionHeader('Key Projects');
     
     optimized.projects.forEach((proj) => {
-      checkPageBreak(16);
+      checkPageBreak(18);
       
       doc.setFont('helvetica', 'bold');
       doc.setFontSize(10);
@@ -429,20 +429,20 @@ export function generateOptimizedResumePdf(optimized: import('../types/resume').
         doc.setTextColor(0, 113, 227);
         doc.text(`[${proj.techStack.join(', ')}]`, pageWidth - margin, y, { align: 'right' });
       }
-      y += 4.5;
+      y += 4.8;
 
       proj.bullets.forEach((bullet) => {
-        checkPageBreak(10);
+        checkPageBreak(11);
         doc.setFont('helvetica', 'normal');
         doc.setFontSize(9);
         doc.setTextColor(30, 41, 59);
         doc.text('•', margin + 2, y);
         const bulletLines = doc.splitTextToSize(bullet, contentWidth - 7);
         doc.text(bulletLines, margin + 6, y);
-        y += bulletLines.length * 4.2 + 1.5;
+        y += bulletLines.length * 4.4 + 2;
       });
 
-      y += 2.5;
+      y += 3.5;
     });
   }
 
@@ -462,14 +462,14 @@ export function generateOptimizedResumePdf(optimized: import('../types/resume').
         doc.setFontSize(9);
         doc.setTextColor(71, 85, 105);
         doc.text(edu.year, pageWidth - margin, y, { align: 'right' });
-        y += 4;
+        y += 4.5;
 
         doc.setFont('helvetica', 'italic');
         doc.setFontSize(9);
         doc.setTextColor(71, 85, 105);
         const eduLine = edu.institution + (edu.details ? `  —  ${edu.details}` : '');
         doc.text(eduLine, margin, y);
-        y += 5.5;
+        y += 6;
       });
     }
 

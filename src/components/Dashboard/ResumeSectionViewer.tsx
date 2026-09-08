@@ -107,55 +107,57 @@ export const ResumeSectionViewer: React.FC<ResumeSectionViewerProps> = ({ sectio
       </div>
 
       {/* Tab Content Display */}
-      <div className="bg-slate-50 dark:bg-slate-800/60 border border-slate-200/70 dark:border-slate-700/70 rounded-2xl p-4 min-h-[160px] text-xs text-slate-800 dark:text-slate-200 leading-relaxed font-sans transition-colors duration-500">
+      <div className="bg-slate-50 dark:bg-slate-800/60 border border-slate-200/70 dark:border-slate-700/70 rounded-2xl p-5 min-h-[160px] text-xs sm:text-[13px] text-slate-800 dark:text-slate-200 leading-relaxed font-sans transition-colors duration-500">
         {activeTab === 'summary' && (
-          <p>{sections.summary || 'No explicit executive summary section detected.'}</p>
+          <p className="leading-[1.7] text-slate-700 dark:text-slate-300">
+            {sections.summary || 'No explicit executive summary section detected.'}
+          </p>
         )}
 
         {activeTab === 'experience' && (
           <div className="space-y-3">
             {sections.experience && sections.experience.length > 0 ? (
               sections.experience.map((exp, idx) => (
-                <div key={idx} className="p-3 bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-700/80 rounded-xl shadow-2xs transition-colors duration-500">
-                  <p>{exp}</p>
+                <div key={idx} className="p-3.5 bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-700/80 rounded-xl shadow-2xs transition-colors duration-500">
+                  <p className="leading-relaxed text-slate-700 dark:text-slate-300">{exp}</p>
                 </div>
               ))
             ) : (
-              <p>Experience bullets extracted in full raw stream.</p>
+              <p className="text-slate-500">Experience bullets extracted in full raw stream.</p>
             )}
           </div>
         )}
 
         {activeTab === 'education' && (
-          <div className="space-y-2">
+          <div className="space-y-2.5">
             {sections.education && sections.education.length > 0 ? (
               sections.education.map((edu, idx) => (
-                <div key={idx} className="p-3 bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-700/80 rounded-xl shadow-2xs transition-colors duration-500">
-                  <p>{edu}</p>
+                <div key={idx} className="p-3.5 bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-700/80 rounded-xl shadow-2xs transition-colors duration-500">
+                  <p className="leading-relaxed text-slate-700 dark:text-slate-300">{edu}</p>
                 </div>
               ))
             ) : (
-              <p>Education entries extracted in raw text.</p>
+              <p className="text-slate-500">Education entries extracted in raw text.</p>
             )}
           </div>
         )}
 
         {activeTab === 'projects' && (
-          <div className="space-y-2">
+          <div className="space-y-2.5">
             {sections.projects && sections.projects.length > 0 ? (
               sections.projects.map((proj, idx) => (
-                <div key={idx} className="p-3 bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-700/80 rounded-xl shadow-2xs transition-colors duration-500">
-                  <p>{proj}</p>
+                <div key={idx} className="p-3.5 bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-700/80 rounded-xl shadow-2xs transition-colors duration-500">
+                  <p className="leading-relaxed text-slate-700 dark:text-slate-300">{proj}</p>
                 </div>
               ))
             ) : (
-              <p>Projects highlighted in skill inventory.</p>
+              <p className="text-slate-500">Projects highlighted in skill inventory.</p>
             )}
           </div>
         )}
 
         {activeTab === 'raw' && (
-          <pre className="font-mono text-[11px] whitespace-pre-wrap text-slate-800 dark:text-slate-200 bg-white dark:bg-slate-900 p-3 rounded-xl border border-slate-200/80 dark:border-slate-700/80 max-h-80 overflow-y-auto transition-colors duration-500">
+          <pre className="font-mono text-[11px] leading-relaxed whitespace-pre-wrap text-slate-800 dark:text-slate-200 bg-white dark:bg-slate-900 p-4 rounded-xl border border-slate-200/80 dark:border-slate-700/80 max-h-80 overflow-y-auto transition-colors duration-500">
             {rawText}
           </pre>
         )}

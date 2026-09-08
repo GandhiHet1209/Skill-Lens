@@ -161,6 +161,9 @@ export const TopHeroScoreCard: React.FC<TopHeroScoreCardProps> = ({
           >
             <Wand2 className="w-4 h-4 text-slate-950" />
             <span>✨ Fix & Optimize Resume</span>
+            <span className="text-[9px] px-1.5 py-0.5 rounded bg-slate-950/20 font-black tracking-wider uppercase border border-slate-950/20">
+              BETA
+            </span>
           </button>
 
           <button

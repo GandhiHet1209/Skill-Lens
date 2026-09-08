@@ -8,6 +8,7 @@ export interface TabOption {
   icon: React.ElementType;
   badge?: string | number;
   isSpecial?: boolean;
+  isBeta?: boolean;
 }
 
 interface DashboardTabsProps {
@@ -29,7 +30,7 @@ export const DashboardTabs: React.FC<DashboardTabsProps> = ({
 }) => {
   const tabs: TabOption[] = [
     { id: 'overview', label: 'Executive Overview', icon: LayoutDashboard },
-    { id: 'optimized', label: 'Optimized Resume', icon: Wand2, badge: optimizedScore ? `${optimizedScore}% ATS` : '✨ Auto-Fix', isSpecial: true },
+    { id: 'optimized', label: 'Optimized Resume', icon: Wand2, badge: optimizedScore ? `${optimizedScore}% ATS` : '✨ Auto-Fix', isSpecial: true, isBeta: true },
     { id: 'recommendations', label: 'AI Recommendations', icon: Sparkles, badge: recsCount },
     { id: 'ats', label: 'ATS Job Match', icon: Target, badge: atsScore ? `${atsScore}%` : undefined },
     { id: 'skills', label: 'Skill Intelligence', icon: Award, badge: skillsCount },
@@ -67,6 +68,12 @@ export const DashboardTabs: React.FC<DashboardTabsProps> = ({
                   : tab.isSpecial ? 'text-amber-500 dark:text-amber-400' : 'text-slate-500 dark:text-slate-400'
               }`} />
               <span>{tab.label}</span>
+
+              {tab.isBeta && (
+                <span className="text-[9px] font-black uppercase tracking-wider px-1.5 py-0.5 rounded-md bg-amber-500/20 text-amber-700 dark:text-amber-300 border border-amber-500/40">
+                  BETA
+                </span>
+              )}
 
               {tab.badge !== undefined && (
                 <span

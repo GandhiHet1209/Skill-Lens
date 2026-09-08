@@ -140,9 +140,14 @@ export const OptimizedResumeView: React.FC<OptimizedResumeViewProps> = ({
     return (
       <div className="bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 rounded-3xl p-8 text-center shadow-xs space-y-4">
         <AlertCircle className="w-10 h-10 text-amber-500 mx-auto" />
-        <h3 className="text-base font-bold text-slate-900 dark:text-white">
-          Ready to Generate Your Optimized Resume
-        </h3>
+        <div className="flex items-center justify-center gap-2">
+          <h3 className="text-base font-bold text-slate-900 dark:text-white">
+            Ready to Generate Your Optimized Resume
+          </h3>
+          <span className="text-[9px] px-1.5 py-0.5 rounded bg-amber-500/20 text-amber-700 dark:text-amber-300 font-black tracking-wider uppercase border border-amber-500/30">
+            BETA
+          </span>
+        </div>
         <p className="text-xs text-slate-500 dark:text-slate-400 max-w-md mx-auto">
           We will automatically resolve all identified deficiencies and output an ATS-compliant, executive-formatted resume with your original layout intact.
         </p>
@@ -152,6 +157,9 @@ export const OptimizedResumeView: React.FC<OptimizedResumeViewProps> = ({
         >
           <Sparkles className="w-4 h-4" />
           <span>Generate Optimized Resume Now</span>
+          <span className="text-[9px] px-1.5 py-0.5 rounded bg-white/20 text-white font-black tracking-wider uppercase">
+            BETA
+          </span>
         </button>
       </div>
     );
@@ -179,16 +187,27 @@ export const OptimizedResumeView: React.FC<OptimizedResumeViewProps> = ({
           <div className="space-y-2">
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/15 text-xs font-bold tracking-wide uppercase">
               <Sparkles className="w-3.5 h-3.5 text-amber-300" />
-              <span>Full Resume Optimization Complete</span>
+              <span>Resume Optimization Engine</span>
+              <span className="px-1.5 py-0.5 rounded bg-amber-400 text-slate-950 text-[9px] font-black tracking-wider">BETA</span>
             </div>
 
-            <h2 className="text-2xl sm:text-3xl font-extrabold tracking-tight">
-              Optimized Executive Resume
-            </h2>
+            <div className="flex items-center gap-2.5 flex-wrap">
+              <h2 className="text-2xl sm:text-3xl font-extrabold tracking-tight">
+                Optimized Executive Resume
+              </h2>
+              <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-amber-400 text-slate-950 text-[10px] font-black uppercase tracking-wider shadow-xs">
+                BETA
+              </span>
+            </div>
 
             <p className="text-xs sm:text-sm text-blue-100 max-w-xl leading-relaxed">
               Every fault, passive bullet, and keyword gap has been transformed into quantifiable business impact while faithfully keeping your original format, chronology, and authentic credentials.
             </p>
+            
+            <div className="inline-flex items-center gap-2 px-2.5 py-1 rounded-lg bg-amber-400/10 border border-amber-300/20 text-[11px] text-amber-200">
+              <span className="w-1.5 h-1.5 rounded-full bg-amber-400 animate-ping" />
+              <span>Work in progress: Sections and optimization models are continuously being enhanced.</span>
+            </div>
           </div>
 
           {/* Right Scores Card */}
@@ -391,186 +410,221 @@ export const OptimizedResumeView: React.FC<OptimizedResumeViewProps> = ({
         <motion.div
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
-          className="flex justify-center"
+          className="w-full flex flex-col items-center"
         >
-          {/* Printable / Viewable Resume Page */}
-          <div className="w-full max-w-4xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 rounded-3xl p-8 sm:p-12 shadow-xl shadow-slate-200/50 dark:shadow-none text-slate-800 dark:text-slate-200 space-y-6 transition-colors duration-500">
+          {/* Subtle Document Presentation Frame */}
+          <div className="w-full max-w-4xl bg-slate-100/75 dark:bg-slate-950/60 p-3 sm:p-7 rounded-3xl border border-slate-200/70 dark:border-slate-800/80 shadow-inner flex flex-col items-center gap-3">
             
-            {/* 1. Header Section */}
-            <div className="text-center pb-6 border-b border-slate-200/80 dark:border-slate-800">
-              <h1 className="text-2xl sm:text-3xl font-bold text-slate-900 dark:text-white tracking-tight">
-                {optimizedData.candidateName}
-              </h1>
-
-              {optimizedData.targetTitle && (
-                <p className="text-sm font-bold text-[#0071e3] dark:text-blue-400 uppercase tracking-wider mt-1">
-                  {optimizedData.targetTitle}
-                </p>
-              )}
-
-              <div className="flex flex-wrap items-center justify-center gap-2.5 text-xs text-slate-500 dark:text-slate-400 mt-2 font-medium">
-                {optimizedData.contact.email && <span>{optimizedData.contact.email}</span>}
-                {optimizedData.contact.phone && <span>• {optimizedData.contact.phone}</span>}
-                {optimizedData.contact.location && <span>• {optimizedData.contact.location}</span>}
-                {optimizedData.contact.linkedin && <span>• {optimizedData.contact.linkedin}</span>}
-                {optimizedData.contact.github && <span>• {optimizedData.contact.github}</span>}
+            {/* Document Header Status Bar */}
+            <div className="w-full flex items-center justify-between px-2 text-[11px] text-slate-500 dark:text-slate-400 font-medium">
+              <div className="flex items-center gap-2">
+                <FileText className="w-3.5 h-3.5 text-[#0071e3] dark:text-blue-400" />
+                <span>Executive Letterhead • US Letter / A4 Proportions</span>
               </div>
+              <span className="hidden sm:inline-block px-2.5 py-0.5 rounded-full bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 text-slate-600 dark:text-slate-300 text-[10px] font-semibold">
+                Airy Typography & Refined Spacing
+              </span>
             </div>
 
-            {/* 2. Professional Summary */}
-            {optimizedData.summary && (
-              <div className="space-y-2">
-                <div className="flex items-center gap-2">
-                  <h3 className="text-xs font-extrabold uppercase tracking-widest text-slate-900 dark:text-white">
-                    Professional Summary
-                  </h3>
-                  <div className="h-px bg-[#0071e3] w-12" />
-                  <div className="h-px bg-slate-200 dark:bg-slate-800 flex-1" />
-                </div>
-                <p className="text-xs sm:text-sm text-slate-700 dark:text-slate-300 leading-relaxed">
-                  {optimizedData.summary}
-                </p>
-              </div>
-            )}
+            {/* Printable / Viewable Resume Page */}
+            <div className="w-full bg-white dark:bg-slate-900 border border-slate-200/90 dark:border-slate-800 rounded-2xl sm:rounded-3xl p-7 sm:p-14 shadow-xl shadow-slate-200/60 dark:shadow-slate-950/70 text-slate-800 dark:text-slate-200 space-y-7 transition-colors duration-500">
+              
+              {/* 1. Header Section */}
+              <div className="text-center pb-7 border-b border-slate-200/80 dark:border-slate-800">
+                <h1 className="text-2xl sm:text-[32px] font-extrabold text-slate-900 dark:text-white tracking-tight leading-tight">
+                  {optimizedData.candidateName}
+                </h1>
 
-            {/* 3. Technical Skills Categorized */}
-            {optimizedData.skillsCategories && optimizedData.skillsCategories.length > 0 && (
-              <div className="space-y-2">
-                <div className="flex items-center gap-2">
-                  <h3 className="text-xs font-extrabold uppercase tracking-widest text-slate-900 dark:text-white">
-                    Technical Skills & Core Competencies
-                  </h3>
-                  <div className="h-px bg-[#0071e3] w-12" />
-                  <div className="h-px bg-slate-200 dark:bg-slate-800 flex-1" />
-                </div>
+                {optimizedData.targetTitle && (
+                  <p className="text-xs sm:text-sm font-bold text-[#0071e3] dark:text-blue-400 uppercase tracking-widest mt-1.5">
+                    {optimizedData.targetTitle}
+                  </p>
+                )}
 
-                <div className="space-y-1.5 pt-1">
-                  {optimizedData.skillsCategories.map((cat, idx) => (
-                    <div key={idx} className="text-xs flex flex-col sm:flex-row sm:items-baseline gap-1 sm:gap-2">
-                      <span className="font-bold text-slate-900 dark:text-white shrink-0 sm:w-44">
-                        {cat.name}:
-                      </span>
-                      <span className="text-slate-700 dark:text-slate-300 leading-normal">
-                        {cat.skills.join(', ')}
-                      </span>
-                    </div>
-                  ))}
-                </div>
-              </div>
-            )}
-
-            {/* 4. Professional Experience */}
-            {optimizedData.experience && optimizedData.experience.length > 0 && (
-              <div className="space-y-4">
-                <div className="flex items-center gap-2">
-                  <h3 className="text-xs font-extrabold uppercase tracking-widest text-slate-900 dark:text-white">
-                    Work Experience
-                  </h3>
-                  <div className="h-px bg-[#0071e3] w-12" />
-                  <div className="h-px bg-slate-200 dark:bg-slate-800 flex-1" />
-                </div>
-
-                <div className="space-y-5">
-                  {optimizedData.experience.map((exp, idx) => (
-                    <div key={idx} className="space-y-2">
-                      <div className="flex flex-col sm:flex-row sm:items-center justify-between text-xs gap-1">
-                        <div>
-                          <span className="font-bold text-sm text-slate-900 dark:text-white">
-                            {exp.role}
-                          </span>
-                          <span className="text-[#0071e3] dark:text-blue-400 font-semibold ml-2">
-                            | {exp.company}
-                          </span>
-                        </div>
-                        <div className="text-slate-500 dark:text-slate-400 text-xs font-medium">
-                          {exp.location ? `${exp.location} • ` : ''}{exp.period}
-                        </div>
-                      </div>
-
-                      <ul className="space-y-1.5 pl-4 list-disc text-xs sm:text-sm text-slate-700 dark:text-slate-300 marker:text-[#0071e3]">
-                        {exp.bullets.map((bullet, bIdx) => (
-                          <li key={bIdx} className="leading-relaxed">
-                            {bullet}
-                          </li>
-                        ))}
-                      </ul>
-                    </div>
-                  ))}
-                </div>
-              </div>
-            )}
-
-            {/* 5. Key Projects */}
-            {optimizedData.projects && optimizedData.projects.length > 0 && (
-              <div className="space-y-3">
-                <div className="flex items-center gap-2">
-                  <h3 className="text-xs font-extrabold uppercase tracking-widest text-slate-900 dark:text-white">
-                    Key Projects
-                  </h3>
-                  <div className="h-px bg-[#0071e3] w-12" />
-                  <div className="h-px bg-slate-200 dark:bg-slate-800 flex-1" />
-                </div>
-
-                <div className="space-y-3">
-                  {optimizedData.projects.map((proj, idx) => (
-                    <div key={idx} className="space-y-1">
-                      <div className="flex items-center justify-between text-xs">
-                        <span className="font-bold text-slate-900 dark:text-white">
-                          {proj.name}
-                        </span>
-                        {proj.techStack && (
-                          <span className="text-[11px] text-[#0071e3] dark:text-blue-400 font-mono">
-                            [{proj.techStack.join(', ')}]
-                          </span>
-                        )}
-                      </div>
-                      <ul className="pl-4 list-disc text-xs text-slate-700 dark:text-slate-300 marker:text-[#0071e3]">
-                        {proj.bullets.map((b, bIdx) => (
-                          <li key={bIdx}>{b}</li>
-                        ))}
-                      </ul>
-                    </div>
-                  ))}
-                </div>
-              </div>
-            )}
-
-            {/* 6. Education & Certifications */}
-            {((optimizedData.education && optimizedData.education.length > 0) || (optimizedData.certifications && optimizedData.certifications.length > 0)) && (
-              <div className="space-y-3">
-                <div className="flex items-center gap-2">
-                  <h3 className="text-xs font-extrabold uppercase tracking-widest text-slate-900 dark:text-white">
-                    Education & Certifications
-                  </h3>
-                  <div className="h-px bg-[#0071e3] w-12" />
-                  <div className="h-px bg-slate-200 dark:bg-slate-800 flex-1" />
-                </div>
-
-                <div className="space-y-2 text-xs">
-                  {optimizedData.education?.map((edu, idx) => (
-                    <div key={idx} className="flex flex-col sm:flex-row sm:items-center justify-between">
-                      <div>
-                        <span className="font-bold text-slate-900 dark:text-white">{edu.degree}</span>
-                        <span className="text-slate-600 dark:text-slate-400 ml-2">
-                          — {edu.institution} {edu.details ? `(${edu.details})` : ''}
-                        </span>
-                      </div>
-                      <span className="text-slate-500 dark:text-slate-400">{edu.year}</span>
-                    </div>
-                  ))}
-
-                  {optimizedData.certifications && optimizedData.certifications.length > 0 && (
-                    <div className="pt-1">
-                      <span className="font-bold text-slate-900 dark:text-white">Certifications: </span>
-                      <span className="text-slate-700 dark:text-slate-300">
-                        {optimizedData.certifications.join(' • ')}
-                      </span>
-                    </div>
+                <div className="flex flex-wrap items-center justify-center gap-x-3.5 gap-y-1.5 text-xs text-slate-600 dark:text-slate-400 mt-3 font-medium">
+                  {optimizedData.contact.email && <span>{optimizedData.contact.email}</span>}
+                  {optimizedData.contact.phone && (
+                    <>
+                      <span className="text-slate-300 dark:text-slate-700 select-none">•</span>
+                      <span>{optimizedData.contact.phone}</span>
+                    </>
+                  )}
+                  {optimizedData.contact.location && (
+                    <>
+                      <span className="text-slate-300 dark:text-slate-700 select-none">•</span>
+                      <span>{optimizedData.contact.location}</span>
+                    </>
+                  )}
+                  {optimizedData.contact.linkedin && (
+                    <>
+                      <span className="text-slate-300 dark:text-slate-700 select-none">•</span>
+                      <span>{optimizedData.contact.linkedin}</span>
+                    </>
+                  )}
+                  {optimizedData.contact.github && (
+                    <>
+                      <span className="text-slate-300 dark:text-slate-700 select-none">•</span>
+                      <span>{optimizedData.contact.github}</span>
+                    </>
                   )}
                 </div>
               </div>
-            )}
 
+              {/* 2. Professional Summary */}
+              {optimizedData.summary && (
+                <div className="space-y-3">
+                  <div className="flex items-center gap-3">
+                    <h3 className="text-xs font-black uppercase tracking-[0.18em] text-slate-900 dark:text-white shrink-0">
+                      Professional Summary
+                    </h3>
+                    <div className="h-0.5 bg-[#0071e3] w-12 rounded-full" />
+                    <div className="h-px bg-slate-200 dark:bg-slate-800 flex-1" />
+                  </div>
+                  <p className="text-xs sm:text-[13px] text-slate-700 dark:text-slate-300 leading-[1.75]">
+                    {optimizedData.summary}
+                  </p>
+                </div>
+              )}
+
+              {/* 3. Technical Skills Categorized */}
+              {optimizedData.skillsCategories && optimizedData.skillsCategories.length > 0 && (
+                <div className="space-y-3">
+                  <div className="flex items-center gap-3">
+                    <h3 className="text-xs font-black uppercase tracking-[0.18em] text-slate-900 dark:text-white shrink-0">
+                      Technical Skills & Core Competencies
+                    </h3>
+                    <div className="h-0.5 bg-[#0071e3] w-12 rounded-full" />
+                    <div className="h-px bg-slate-200 dark:bg-slate-800 flex-1" />
+                  </div>
+
+                  <div className="space-y-2 pt-0.5">
+                    {optimizedData.skillsCategories.map((cat, idx) => (
+                      <div key={idx} className="text-xs sm:text-[13px] flex flex-col sm:flex-row sm:items-baseline gap-1 sm:gap-3">
+                        <span className="font-bold text-slate-900 dark:text-white shrink-0 sm:w-48">
+                          {cat.name}:
+                        </span>
+                        <span className="text-slate-700 dark:text-slate-300 leading-[1.65]">
+                          {cat.skills.join(', ')}
+                        </span>
+                      </div>
+                    ))}
+                  </div>
+                </div>
+              )}
+
+              {/* 4. Professional Experience */}
+              {optimizedData.experience && optimizedData.experience.length > 0 && (
+                <div className="space-y-4">
+                  <div className="flex items-center gap-3">
+                    <h3 className="text-xs font-black uppercase tracking-[0.18em] text-slate-900 dark:text-white shrink-0">
+                      Work Experience
+                    </h3>
+                    <div className="h-0.5 bg-[#0071e3] w-12 rounded-full" />
+                    <div className="h-px bg-slate-200 dark:bg-slate-800 flex-1" />
+                  </div>
+
+                  <div className="space-y-6">
+                    {optimizedData.experience.map((exp, idx) => (
+                      <div key={idx} className="space-y-2.5">
+                        <div className="flex flex-col sm:flex-row sm:items-center justify-between text-xs gap-1">
+                          <div>
+                            <span className="font-bold text-[13.5px] text-slate-900 dark:text-white">
+                              {exp.role}
+                            </span>
+                            <span className="text-[#0071e3] dark:text-blue-400 font-semibold ml-2">
+                              | {exp.company}
+                            </span>
+                          </div>
+                          <div className="text-slate-500 dark:text-slate-400 text-xs font-medium">
+                            {exp.location ? `${exp.location} • ` : ''}{exp.period}
+                          </div>
+                        </div>
+
+                        <ul className="space-y-2.5 pl-5 list-disc text-xs sm:text-[13px] text-slate-700 dark:text-slate-300 marker:text-[#0071e3]">
+                          {exp.bullets.map((bullet, bIdx) => (
+                            <li key={bIdx} className="leading-[1.68]">
+                              {bullet}
+                            </li>
+                          ))}
+                        </ul>
+                      </div>
+                    ))}
+                  </div>
+                </div>
+              )}
+
+              {/* 5. Key Projects */}
+              {optimizedData.projects && optimizedData.projects.length > 0 && (
+                <div className="space-y-3.5">
+                  <div className="flex items-center gap-3">
+                    <h3 className="text-xs font-black uppercase tracking-[0.18em] text-slate-900 dark:text-white shrink-0">
+                      Key Projects
+                    </h3>
+                    <div className="h-0.5 bg-[#0071e3] w-12 rounded-full" />
+                    <div className="h-px bg-slate-200 dark:bg-slate-800 flex-1" />
+                  </div>
+
+                  <div className="space-y-4">
+                    {optimizedData.projects.map((proj, idx) => (
+                      <div key={idx} className="space-y-1.5">
+                        <div className="flex items-center justify-between text-xs sm:text-[13px]">
+                          <span className="font-bold text-slate-900 dark:text-white">
+                            {proj.name}
+                          </span>
+                          {proj.techStack && (
+                            <span className="text-[11px] text-[#0071e3] dark:text-blue-400 font-mono font-medium">
+                              [{proj.techStack.join(', ')}]
+                            </span>
+                          )}
+                        </div>
+                        <ul className="pl-5 list-disc text-xs sm:text-[13px] text-slate-700 dark:text-slate-300 marker:text-[#0071e3] space-y-1.5">
+                          {proj.bullets.map((b, bIdx) => (
+                            <li key={bIdx} className="leading-[1.65]">{b}</li>
+                          ))}
+                        </ul>
+                      </div>
+                    ))}
+                  </div>
+                </div>
+              )}
+
+              {/* 6. Education & Certifications */}
+              {((optimizedData.education && optimizedData.education.length > 0) || (optimizedData.certifications && optimizedData.certifications.length > 0)) && (
+                <div className="space-y-3.5">
+                  <div className="flex items-center gap-3">
+                    <h3 className="text-xs font-black uppercase tracking-[0.18em] text-slate-900 dark:text-white shrink-0">
+                      Education & Certifications
+                    </h3>
+                    <div className="h-0.5 bg-[#0071e3] w-12 rounded-full" />
+                    <div className="h-px bg-slate-200 dark:bg-slate-800 flex-1" />
+                  </div>
+
+                  <div className="space-y-3 text-xs sm:text-[13px]">
+                    {optimizedData.education?.map((edu, idx) => (
+                      <div key={idx} className="flex flex-col sm:flex-row sm:items-center justify-between">
+                        <div>
+                          <span className="font-bold text-slate-900 dark:text-white">{edu.degree}</span>
+                          <span className="text-slate-600 dark:text-slate-400 ml-2">
+                            — {edu.institution} {edu.details ? `(${edu.details})` : ''}
+                          </span>
+                        </div>
+                        <span className="text-slate-500 dark:text-slate-400">{edu.year}</span>
+                      </div>
+                    ))}
+
+                    {optimizedData.certifications && optimizedData.certifications.length > 0 && (
+                      <div className="pt-1.5 leading-relaxed">
+                        <span className="font-bold text-slate-900 dark:text-white">Certifications: </span>
+                        <span className="text-slate-700 dark:text-slate-300">
+                          {optimizedData.certifications.join('  •  ')}
+                        </span>
+                      </div>
+                    )}
+                  </div>
+                </div>
+              )}
+
+            </div>
           </div>
         </motion.div>
       )}
