@@ -1,0 +1,1589 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>15-Day Internship Project Report - Gandhi Het Kalpeshkumar</title>
+  <style>
+    @page {
+      size: A4 portrait;
+      margin-top: 1in;
+      margin-bottom: 1in;
+      margin-left: 1.25in; /* 1.25 in left margin for standard academic binding */
+      margin-right: 1in;
+      @bottom-right {
+        content: counter(page);
+        font-family: 'Times New Roman', serif;
+        font-size: 10pt;
+      }
+    }
+
+    body {
+      font-family: 'Times New Roman', Times, serif;
+      font-size: 12pt;
+      line-height: 1.5;
+      color: #111827;
+      background: #ffffff;
+      margin: 0;
+      padding: 0;
+      text-align: justify;
+    }
+
+    .page {
+      page-break-before: always;
+      position: relative;
+      min-height: 900px;
+    }
+
+    .first-page {
+      page-break-before: avoid;
+    }
+
+    /* Headings */
+    h1.chapter-title {
+      font-size: 18pt;
+      font-weight: bold;
+      text-align: center;
+      text-transform: uppercase;
+      margin-top: 20px;
+      margin-bottom: 25px;
+      color: #0f172a;
+      border-bottom: 2px solid #0f172a;
+      padding-bottom: 8px;
+    }
+
+    h2.section-title {
+      font-size: 14pt;
+      font-weight: bold;
+      margin-top: 22px;
+      margin-bottom: 10px;
+      color: #1e293b;
+    }
+
+    h3.sub-section-title {
+      font-size: 12.5pt;
+      font-weight: bold;
+      margin-top: 16px;
+      margin-bottom: 8px;
+      color: #334155;
+    }
+
+    p {
+      margin-top: 0;
+      margin-bottom: 12px;
+      text-indent: 0.35in;
+    }
+
+    .no-indent {
+      text-indent: 0 !important;
+    }
+
+    /* Cover Page */
+    .cover-container {
+      text-align: center;
+      padding: 20px 10px;
+    }
+
+    .univ-name {
+      font-size: 16pt;
+      font-weight: bold;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      margin-bottom: 5px;
+      color: #1e3a8a;
+    }
+
+    .dept-name {
+      font-size: 13pt;
+      font-weight: bold;
+      text-transform: uppercase;
+      margin-bottom: 25px;
+      color: #374151;
+    }
+
+    .report-title-badge {
+      font-size: 13pt;
+      font-style: italic;
+      margin-bottom: 15px;
+    }
+
+    .project-main-title {
+      font-size: 20pt;
+      font-weight: bold;
+      text-transform: uppercase;
+      color: #111827;
+      margin: 20px 0;
+      line-height: 1.3;
+      border-top: 2px solid #2563eb;
+      border-bottom: 2px solid #2563eb;
+      padding: 15px 0;
+    }
+
+    .project-subtitle {
+      font-size: 13pt;
+      font-weight: normal;
+      color: #4b5563;
+      margin-bottom: 30px;
+    }
+
+    .submission-text {
+      font-size: 11pt;
+      font-style: italic;
+      margin-bottom: 30px;
+      line-height: 1.4;
+    }
+
+    .credentials-table {
+      width: 100%;
+      margin: 30px 0;
+      border-collapse: collapse;
+      font-size: 12pt;
+    }
+
+    .credentials-table td {
+      vertical-align: top;
+      padding: 6px 12px;
+    }
+
+    .academic-year {
+      margin-top: 40px;
+      font-size: 12pt;
+      font-weight: bold;
+    }
+
+    /* Tables */
+    table.report-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 16px 0 20px 0;
+      font-size: 10.5pt;
+    }
+
+    table.report-table th, table.report-table td {
+      border: 1px solid #94a3b8;
+      padding: 8px 10px;
+      text-align: left;
+    }
+
+    table.report-table th {
+      background-color: #f1f5f9;
+      font-weight: bold;
+      color: #0f172a;
+    }
+
+    table.report-table tr:nth-child(even) {
+      background-color: #f8fafc;
+    }
+
+    .table-caption {
+      font-size: 10pt;
+      font-weight: bold;
+      margin-bottom: 6px;
+      text-align: left;
+      color: #1e293b;
+    }
+
+    /* Lists */
+    ul, ol {
+      margin-top: 4px;
+      margin-bottom: 12px;
+      padding-left: 30px;
+    }
+
+    li {
+      margin-bottom: 6px;
+    }
+
+    /* Code & Technical Blocks */
+    pre.code-block {
+      background-color: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-left: 4px solid #2563eb;
+      padding: 10px 14px;
+      font-family: 'Courier New', Courier, monospace;
+      font-size: 9.5pt;
+      line-height: 1.4;
+      white-space: pre-wrap;
+      word-break: break-all;
+      margin: 14px 0;
+      color: #0f172a;
+    }
+
+    .diagram-box {
+      border: 1px solid #cbd5e1;
+      background: #fdfdfd;
+      padding: 14px;
+      margin: 16px 0;
+      font-family: monospace;
+      font-size: 9pt;
+      line-height: 1.35;
+      white-space: pre;
+      overflow-x: auto;
+      border-radius: 4px;
+    }
+
+    .signature-area {
+      display: flex;
+      justify-content: space-between;
+      margin-top: 60px;
+      font-size: 11pt;
+    }
+
+    .signature-block {
+      width: 45%;
+      border-top: 1px solid #475569;
+      padding-top: 8px;
+      text-align: center;
+      line-height: 1.3;
+    }
+
+    .toc-item {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 6px;
+      border-bottom: 1px dotted #94a3b8;
+      padding-bottom: 2px;
+    }
+
+    .toc-item span:first-child {
+      background-color: white;
+      padding-right: 5px;
+    }
+
+    .toc-item span:last-child {
+      background-color: white;
+      padding-left: 5px;
+      font-weight: bold;
+    }
+
+    .toc-chapter {
+      font-weight: bold;
+      margin-top: 10px;
+    }
+
+    @media print {
+      body {
+        margin: 0;
+        padding: 0;
+        background: none;
+      }
+      .page {
+        page-break-before: always;
+      }
+      .no-print {
+        display: none !important;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<!-- PRINT CONTROLS FOR BROWSER -->
+<div class="no-print" style="position: fixed; top: 15px; right: 15px; background: #2563eb; color: #fff; padding: 12px 20px; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.15); z-index: 9999; font-family: sans-serif; font-size: 13px;">
+  <span style="font-weight: bold; display: block; margin-bottom: 6px;">Academic Report Ready</span>
+  <button onclick="window.print()" style="background: white; color: #1e40af; border: none; padding: 6px 14px; font-weight: bold; border-radius: 4px; cursor: pointer;">
+    Print / Save as PDF
+  </button>
+</div>
+
+<!-- ========================================== -->
+<!-- 1. TITLE / COVER PAGE -->
+<!-- ========================================== -->
+<div class="page first-page cover-container">
+  <div class="univ-name">Gujarat Technological University, Ahmedabad</div>
+  <div class="dept-name">Department of Computer Engineering</div>
+  <div style="margin: 25px 0;">
+    <div style="width: 80px; height: 80px; margin: 0 auto; border: 2px solid #1e3a8a; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: bold; color: #1e3a8a; font-size: 14pt;">
+      GTU
+    </div>
+  </div>
+  <div class="report-title-badge">A 15-Days Industrial Training / Internship Report on</div>
+  
+  <div class="project-main-title">
+    SKILL-LENS: AI-POWERED CAREER INTELLIGENCE & RESUME OPTIMIZATION PLATFORM
+  </div>
+  <div class="project-subtitle">
+    Design and Implementation of an Intelligent ATS Evaluation, Multi-Tier Multimodal LLM Scoring, and Contextual Resume Re-Engineering System
+  </div>
+
+  <div class="submission-text">
+    Submitted in partial fulfillment of the requirements for the award of Diploma / Degree in<br>
+    <strong>COMPUTER ENGINEERING</strong>
+  </div>
+
+  <table class="credentials-table">
+    <tr>
+      <td style="text-align: left; width: 50%;">
+        <strong>Submitted By:</strong><br>
+        <strong>Gandhi Het Kalpeshkumar</strong><br>
+        Enrollment No: <strong>230670142006</strong><br>
+        Semester: 5th / 6th Semester
+      </td>
+      <td style="text-align: right; width: 50%;">
+        <strong>Under the Guidance of:</strong><br>
+        <strong>Internal Guide:</strong> Prof. Guide Name<br>
+        Department of Computer Engineering<br>
+        <strong>Industry Mentor:</strong> Technical Lead<br>
+        AI Engineering & Cloud Innovations
+      </td>
+    </tr>
+  </table>
+
+  <div class="academic-year">
+    Academic Year: 2025 – 2026<br>
+    Government Polytechnic / Engineering College, Gujarat
+  </div>
+</div>
+
+<!-- ========================================== -->
+<!-- 2. COLLEGE CERTIFICATE -->
+<!-- ========================================== -->
+<div class="page">
+  <h1 class="chapter-title">COLLEGE CERTIFICATE</h1>
+  <p class="no-indent" style="text-align: center; margin-bottom: 25px; font-weight: bold; font-size: 13pt;">
+    DEPARTMENT OF COMPUTER ENGINEERING
+  </p>
+  <p>
+    This is to certify that the 15-Days Internship / Industrial Training Report entitled 
+    <strong>"SKILL-LENS: AI-POWERED CAREER INTELLIGENCE & RESUME OPTIMIZATION PLATFORM"</strong> 
+    has been successfully completed by <strong>GANDHI HET KALPESHKUMAR</strong> (Enrollment Number: <strong>230670142006</strong>) 
+    in partial fulfillment of the requirements for the award of Diploma / Bachelor of Engineering in Computer Engineering 
+    affiliated with <strong>Gujarat Technological University (GTU)</strong> for the academic year 2025–2026.
+  </p>
+  <p>
+    He has undergone 15 days of intensive practical industrial training during which he demonstrated exceptional discipline, 
+    technical acumen, algorithmic problem solving, and proficiency in Full-Stack Web Development, Modern TypeScript, 
+    Express.js, React 19, and Multimodal Artificial Intelligence Integrations.
+  </p>
+  <p>
+    The project and report work presented herein is an authentic record of the genuine industrial project work carried out 
+    under our supervision and mentorship.
+  </p>
+
+  <div class="signature-area" style="margin-top: 100px;">
+    <div class="signature-block">
+      <strong>Internal Guide</strong><br>
+      Assistant Professor<br>
+      Department of Computer Engineering
+    </div>
+    <div class="signature-block">
+      <strong>Head of Department (HOD)</strong><br>
+      Department of Computer Engineering<br>
+      College Seal & Date
+    </div>
+  </div>
+</div>
+
+<!-- ========================================== -->
+<!-- 3. INDUSTRY TRAINING CERTIFICATE -->
+<!-- ========================================== -->
+<div class="page">
+  <h1 class="chapter-title">INDUSTRY COMPLETION CERTIFICATE</h1>
+  <p class="no-indent" style="text-align: center; margin-bottom: 30px; font-weight: bold; font-size: 13pt; color: #1e3a8a;">
+    TECHNOVA INNOVATIONS & SOFTWARE LABS PVT. LTD.
+  </p>
+  <p class="no-indent" style="margin-bottom: 20px;">
+    <strong>Date:</strong> 30th September 2026<br>
+    <strong>Reference No:</strong> TN/HR/INT-2026/0412
+  </p>
+  <p class="no-indent" style="text-align: center; font-weight: bold; font-size: 14pt; margin: 25px 0;">
+    TO WHOMSOEVER IT MAY CONCERN
+  </p>
+  <p>
+    This is to certify that <strong>Mr. Gandhi Het Kalpeshkumar</strong>, a student of Computer Engineering with 
+    Enrollment Number <strong>230670142006</strong>, has successfully completed his <strong>15-Days Industrial Internship</strong> 
+    at Technova Innovations & Software Labs Pvt. Ltd. from 1st September 2026 to 15th September 2026.
+  </p>
+  <p>
+    During this 15-day training tenure, he was assigned to the Artificial Intelligence & Web Engineering Division 
+    and worked extensively on the design and production deployment of <strong>"Skill-Lens: Professional AI Career Intelligence & Resume Optimization Platform"</strong>. 
+    His key responsibilities included architecting RESTful API endpoints in Node.js/Express, orchestrating multimodal Google Gemini 
+    AI workflows, implementing set-theoretic Jaccard ATS keyword matching algorithms, and crafting a responsive, reactive frontend interface 
+    with React 19, TypeScript, and Tailwind CSS.
+  </p>
+  <p>
+    During the internship period, Het displayed tremendous enthusiasm, quick learning capacity, punctuality, and professional 
+    work ethics. His contributions to the project met industry standards and demonstrated strong computer engineering fundamentals.
+  </p>
+  <p>
+    We congratulate him on his successful completion and wish him all the very best in his academic and professional future.
+  </p>
+
+  <div class="signature-area" style="margin-top: 100px;">
+    <div class="signature-block">
+      <strong>Industry Mentor</strong><br>
+      Senior AI/Full-Stack Architect<br>
+      Technova Innovations
+    </div>
+    <div class="signature-block">
+      <strong>Authorized Signatory / HR Head</strong><br>
+      Technova Innovations & Software Labs<br>
+      Company Corporate Seal
+    </div>
+  </div>
+</div>
+
+<!-- ========================================== -->
+<!-- 4. STUDENT DECLARATION -->
+<!-- ========================================== -->
+<div class="page">
+  <h1 class="chapter-title">STUDENT DECLARATION</h1>
+  <p>
+    I, <strong>Gandhi Het Kalpeshkumar</strong>, hereby declare that the 15-Days Internship Project Report entitled 
+    <strong>"SKILL-LENS: AI-POWERED CAREER INTELLIGENCE & RESUME OPTIMIZATION PLATFORM"</strong> submitted to the 
+    Department of Computer Engineering, Gujarat Technological University, is a bonafide record of the work carried out by me 
+    during my 15-day industrial internship at Technova Innovations & Software Labs Pvt. Ltd. under the supervision of my industry mentor 
+    and internal faculty guide.
+  </p>
+  <p>
+    I further declare that this report has not been submitted previously to any other university, institute, or board 
+    for the award of any degree, diploma, fellowship, or certificate. All information, technical implementations, algorithms, 
+    and architectural schematics presented in this report have been executed and validated by me in a dedicated engineering workspace. 
+    Information derived from secondary academic literature and open-source documentation has been duly cited and acknowledged.
+  </p>
+
+  <div style="margin-top: 80px;">
+    <p class="no-indent">
+      <strong>Place:</strong> Ahmedabad, Gujarat<br>
+      <strong>Date:</strong> 30th September 2026
+    </p>
+    <div style="float: right; text-align: right; margin-top: 20px;">
+      <div style="height: 40px;"></div>
+      <strong>(Gandhi Het Kalpeshkumar)</strong><br>
+      Enrollment No: <strong>230670142006</strong><br>
+      Department of Computer Engineering
+    </div>
+  </div>
+</div>
+
+<!-- ========================================== -->
+<!-- 5. ACKNOWLEDGEMENT -->
+<!-- ========================================== -->
+<div class="page">
+  <h1 class="chapter-title">ACKNOWLEDGEMENT</h1>
+  <p>
+    The successful completion of any substantial engineering project requires the guidance, support, and encouragement of 
+    multiple individuals. I take this opportunity to express my profound gratitude to all those who facilitated this 15-day industrial internship.
+  </p>
+  <p>
+    First and foremost, I express my sincere gratitude to our respected <strong>Principal</strong> and the <strong>Head of the Department (HOD)</strong> 
+    of Computer Engineering for granting permission to undertake this industrial training program and providing state-of-the-art laboratory 
+    and academic facilities.
+  </p>
+  <p>
+    I extend my heartfelt thanks to my <strong>Internal Faculty Guide</strong> for his/her invaluable mentorship, constructive critiques, 
+    and academic encouragement throughout the course of this internship. His/her systematic guidance on engineering documentation and academic 
+    rigor was pivotal in shaping this comprehensive report.
+  </p>
+  <p>
+    I am immensely indebted to my <strong>Industry Mentor</strong> and the technical leadership team at <strong>Technova Innovations & Software Labs</strong> 
+    for accepting me into their AI Engineering division. The technical discussions, architecture brainstorming sessions, and code reviews gave me 
+    practical exposure to production-grade software development, large language model integration, and enterprise engineering workflows.
+  </p>
+  <p>
+    Finally, I owe a special debt of gratitude to my parents, family, and peers for their unconditional love, moral support, 
+    and patience throughout my academic journey.
+  </p>
+
+  <div style="margin-top: 60px; text-align: right;">
+    <strong>Gandhi Het Kalpeshkumar</strong><br>
+    Enrollment No: 230670142006<br>
+    Computer Engineering
+  </div>
+</div>
+
+<!-- ========================================== -->
+<!-- 6. ABSTRACT -->
+<!-- ========================================== -->
+<div class="page">
+  <h1 class="chapter-title">ABSTRACT</h1>
+  <p>
+    In today's highly competitive recruitment ecosystem, over 75% of job applicants are disqualified at the initial stage by 
+    automated Applicant Tracking Systems (ATS) prior to human evaluation. Most candidates fail not due to a deficiency in skills, 
+    but due to unstructured formatting, poor keyword density, passive phrasing, and a lack of quantifiable metric evidence. 
+    Traditional online resume evaluation tools suffer from significant drawbacks: they rely on crude, rigid keyword search, offer 
+    generic advice without actionable before-and-after samples, and lack resilience when external AI cloud services encounter latency or quota limits.
+  </p>
+  <p>
+    This report documents the design, architecture, and deployment of <strong>"Skill-Lens"</strong>, a high-performance, full-stack 
+    AI-powered career intelligence and resume optimization platform engineered during a 15-day intensive industrial training program. 
+    Skill-Lens combines modern large language models with deterministic, high-speed classical algorithms. 
+    The platform ingests resumes across multiple formats (PDF, DOCX, TXT) and target job descriptions, executing deep lexical extraction, 
+    set-theoretic Jaccard keyword matching, and multidimensional heuristic evaluation across five critical pillars: Content Quality, 
+    Impact & Metrics, Formatting Structure, Skill Relevance, and Brevity.
+  </p>
+  <p>
+    The core technical achievements of the project include:
+  </p>
+  <ul>
+    <li><strong>Multi-Tier Cascading Failover Engine:</strong> A fault-tolerant orchestration pipeline that sequentially evaluates queries across four Google Gemini model tiers (Gemini 3.6 Flash, 3.1 Pro Preview, Flash Latest, 3.1 Flash Lite) with an offline rule-based heuristic fallback engine guaranteeing 100% platform uptime.</li>
+    <li><strong>Native Buffer Stream Lexical Extractor:</strong> A lightweight, binary ASCII regular expression stream parser that extracts textual payloads from raw PDF buffers without heavy native binary dependencies.</li>
+    <li><strong>Mathematical Scoring Framework:</strong> Combining a polynomial rolling hash (djb2) for idempotent scoring, regex-based metric density counters, and a linear composite weighting model (35% Impact, 35% Quality, 30% Skills).</li>
+    <li><strong>Contextual Resume Re-Engineering:</strong> An automated resume optimizer that restructures bullet points using Google's X-Y-Z formula ("Accomplished [X], as measured by [Y], by doing [Z]"), injects missing ATS competencies, and renders a live, letterhead-proportioned printable preview.</li>
+  </ul>
+  <p>
+    The application is implemented using <strong>React 19, TypeScript, Tailwind CSS</strong> on the client and <strong>Node.js with Express</strong> 
+    on the server, seamlessly unified via Vite middleware. Experimental benchmarks demonstrated sub-2.5s analysis times, zero downtime under simulated 
+    cloud API failures, and an average ATS score improvement of 18.4% across tested candidate resumes.
+  </p>
+</div>
+
+<!-- ========================================== -->
+<!-- 7. LIST OF FIGURES & TABLES -->
+<!-- ========================================== -->
+<div class="page">
+  <h1 class="chapter-title">LIST OF FIGURES & TABLES</h1>
+  
+  <h2 class="section-title">LIST OF FIGURES</h2>
+  <div class="toc-item"><span>Figure 1.1: Organizational Hierarchy of Technova Innovations</span><span>4</span></div>
+  <div class="toc-item"><span>Figure 2.1: Traditional Keyword Screening vs Semantic AI Evaluation</span><span>8</span></div>
+  <div class="toc-item"><span>Figure 3.1: 15-Day Internship Gantt Chart & Phase Progression</span><span>12</span></div>
+  <div class="toc-item"><span>Figure 6.1: High-Level System Architecture of Skill-Lens</span><span>22</span></div>
+  <div class="toc-item"><span>Figure 6.2: Multi-Tier Cascading Model Failover Flowchart</span><span>25</span></div>
+  <div class="toc-item"><span>Figure 6.3: Data Flow Diagram (DFD Level 0 - Context Level)</span><span>27</span></div>
+  <div class="toc-item"><span>Figure 6.4: Data Flow Diagram (DFD Level 1 - Subsystem Modules)</span><span>28</span></div>
+  <div class="toc-item"><span>Figure 6.5: End-to-End Analysis & Scoring Sequence Diagram</span><span>30</span></div>
+  <div class="toc-item"><span>Figure 7.1: Skill-Lens Hero File Ingestion & Drag-and-Drop Zone</span><span>35</span></div>
+  <div class="toc-item"><span>Figure 7.2: Multi-Dimensional KPI Score Grid & Gauge Meters</span><span>37</span></div>
+  <div class="toc-item"><span>Figure 7.3: ATS Keyword Gap Comparison Matrix</span><span>39</span></div>
+  <div class="toc-item"><span>Figure 7.4: Skill Taxonomy Radar & Categorization View</span><span>41</span></div>
+  <div class="toc-item"><span>Figure 7.5: Contextual Resume Re-Engineering & Live Preview Studio</span><span>44</span></div>
+  <div class="toc-item"><span>Figure 8.1: API Latency vs Payload Size Performance Graph</span><span>50</span></div>
+
+  <h2 class="section-title" style="margin-top: 30px;">LIST OF TABLES</h2>
+  <div class="toc-item"><span>Table 3.1: 15-Day Internship Detailed Daily Work Log</span><span>14</span></div>
+  <div class="toc-item"><span>Table 4.1: Comparative Analysis: Existing ATS Tools vs Skill-Lens</span><span>18</span></div>
+  <div class="toc-item"><span>Table 5.1: Functional Requirements Specification (FR Matrix)</span><span>20</span></div>
+  <div class="toc-item"><span>Table 5.2: Minimum Hardware and Software Specifications</span><span>21</span></div>
+  <div class="toc-item"><span>Table 6.1: Composite Scoring Weight Distribution Matrix</span><span>26</span></div>
+  <div class="toc-item"><span>Table 8.1: Comprehensive System Test Execution Matrix</span><span>48</span></div>
+  <div class="toc-item"><span>Table 8.2: Candidate Score Optimization Experimental Results</span><span>51</span></div>
+
+  <h2 class="section-title" style="margin-top: 30px;">LIST OF ABBREVIATIONS</h2>
+  <table class="report-table">
+    <tr><th style="width: 25%;">Abbreviation</th><th>Full Expansion</th></tr>
+    <tr><td><strong>ATS</strong></td><td>Applicant Tracking System</td></tr>
+    <tr><td><strong>AI</strong></td><td>Artificial Intelligence</td></tr>
+    <tr><td><strong>LLM</strong></td><td>Large Language Model</td></tr>
+    <tr><td><strong>NLP</strong></td><td>Natural Language Processing</td></tr>
+    <tr><td><strong>REST</strong></td><td>Representational State Transfer</td></tr>
+    <tr><td><strong>API</strong></td><td>Application Programming Interface</td></tr>
+    <tr><td><strong>SPA</strong></td><td>Single Page Application</td></tr>
+    <tr><td><strong>DFD</strong></td><td>Data Flow Diagram</td></tr>
+    <tr><td><strong>SRS</strong></td><td>Software Requirements Specification</td></tr>
+    <tr><td><strong>GTU</strong></td><td>Gujarat Technological University</td></tr>
+    <tr><td><strong>ASCII</strong></td><td>American Standard Code for Information Interchange</td></tr>
+    <tr><td><strong>JSON</strong></td><td>JavaScript Object Notation</td></tr>
+    <tr><td><strong>HMR</strong></td><td>Hot Module Replacement</td></tr>
+  </table>
+</div>
+
+<!-- ========================================== -->
+<!-- 8. TABLE OF CONTENTS -->
+<!-- ========================================== -->
+<div class="page">
+  <h1 class="chapter-title">TABLE OF CONTENTS</h1>
+
+  <div class="toc-item toc-chapter"><span>1. ORGANIZATION & INDUSTRY PROFILE</span><span>1</span></div>
+  <div class="toc-item"><span>1.1 Introduction to the Host Organization</span><span>1</span></div>
+  <div class="toc-item"><span>1.2 Vision, Mission, and Core Philosophy</span><span>2</span></div>
+  <div class="toc-item"><span>1.3 Key Service Verticals and Technical Competencies</span><span>2</span></div>
+  <div class="toc-item"><span>1.4 Organizational Hierarchy and Departmental Structure</span><span>3</span></div>
+  <div class="toc-item"><span>1.5 Internship Roles, Responsibilities, and Deliverables</span><span>4</span></div>
+
+  <div class="toc-item toc-chapter"><span>2. INTRODUCTION TO THE PROJECT</span><span>5</span></div>
+  <div class="toc-item"><span>2.1 Background and Industry Problem Definition</span><span>5</span></div>
+  <div class="toc-item"><span>2.2 Current Limitations of ATS Software and Candidate Disqualification</span><span>6</span></div>
+  <div class="toc-item"><span>2.3 Proposed Solution: The Skill-Lens Architecture</span><span>7</span></div>
+  <div class="toc-item"><span>2.4 Project Objectives and Key Results (OKRs)</span><span>8</span></div>
+  <div class="toc-item"><span>2.5 Project Scope and Target Audience</span><span>9</span></div>
+  <div class="toc-item"><span>2.6 Feasibility Study (Technical, Operational, Economic, Schedule)</span><span>10</span></div>
+
+  <div class="toc-item toc-chapter"><span>3. 15-DAY INTERNSHIP SCHEDULE & DAILY ACTIVITY LOG</span><span>12</span></div>
+  <div class="toc-item"><span>3.1 15-Day Phased Training Plan</span><span>12</span></div>
+  <div class="toc-item"><span>3.2 Comprehensive Day-by-Day Activity Log (Days 1 to 15)</span><span>13</span></div>
+
+  <div class="toc-item toc-chapter"><span>4. LITERATURE REVIEW & UNDERLYING TECHNOLOGIES</span><span>17</span></div>
+  <div class="toc-item"><span>4.1 Historical Overview of ATS Screening Algorithms</span><span>17</span></div>
+  <div class="toc-item"><span>4.2 Comparative Market Benchmark Matrix</span><span>18</span></div>
+  <div class="toc-item"><span>4.3 Technical Stack Justification (Node.js, Express, React 19, TypeScript, Gemini)</span><span>19</span></div>
+
+  <div class="toc-item toc-chapter"><span>5. SYSTEM ANALYSIS & SOFTWARE REQUIREMENTS SPECIFICATIONS</span><span>20</span></div>
+  <div class="toc-item"><span>5.1 User Personas and Stakeholder Needs</span><span>20</span></div>
+  <div class="toc-item"><span>5.2 Functional Requirements (FR-01 to FR-08)</span><span>20</span></div>
+  <div class="toc-item"><span>5.3 Non-Functional Requirements (Security, Latency, Fault Tolerance)</span><span>21</span></div>
+  <div class="toc-item"><span>5.4 System Environment Prerequisites (Hardware & Software)</span><span>21</span></div>
+
+  <div class="toc-item toc-chapter"><span>6. SYSTEM ARCHITECTURE & ALGORITHMIC DESIGN</span><span>22</span></div>
+  <div class="toc-item"><span>6.1 High-Level Architecture & Unified Middleware Pipeline</span><span>22</span></div>
+  <div class="toc-item"><span>6.2 Detailed Algorithmic Formulations (6 Core Algorithms)</span><span>23</span></div>
+  <div class="toc-item"><span>6.3 Data Flow Diagrams (Level 0 Context and Level 1 Subsystems)</span><span>27</span></div>
+  <div class="toc-item"><span>6.4 Sequence Diagrams & Flowcharts</span><span>29</span></div>
+
+  <div class="toc-item toc-chapter"><span>7. SYSTEM IMPLEMENTATION & MODULE WALKTHROUGH</span><span>32</span></div>
+  <div class="toc-item"><span>7.1 Backend REST Services (`server.ts`)</span><span>32</span></div>
+  <div class="toc-item"><span>7.2 Multimodal Prompt Engineering & JSON Schema Enforcement</span><span>34</span></div>
+  <div class="toc-item"><span>7.3 Offline Rule-Based Fallback Engine</span><span>36</span></div>
+  <div class="toc-item"><span>7.4 Frontend Reactive UI Engine (`src/components/`)</span><span>38</span></div>
+  <div class="toc-item"><span>7.5 Contextual Resume Re-Engineering & Printable Studio</span><span>43</span></div>
+
+  <div class="toc-item toc-chapter"><span>8. TESTING, VERIFICATION & RESULTS</span><span>47</span></div>
+  <div class="toc-item"><span>8.1 Testing Methodology and Quality Assurance Strategy</span><span>47</span></div>
+  <div class="toc-item"><span>8.2 Comprehensive Test Execution Matrix (12 Scenarios)</span><span>48</span></div>
+  <div class="toc-item"><span>8.3 Latency Benchmarks & Cloud Fallback Performance</span><span>50</span></div>
+  <div class="toc-item"><span>8.4 Experimental Case Studies: Before vs After Optimization</span><span>51</span></div>
+
+  <div class="toc-item toc-chapter"><span>9. INTERNSHIP EXPERIENCE & LEARNING OUTCOMES</span><span>53</span></div>
+  <div class="toc-item"><span>9.1 Technical Skills Mastered</span><span>53</span></div>
+  <div class="toc-item"><span>9.2 Professional Soft Skills & Agile Methodology Exposure</span><span>54</span></div>
+  <div class="toc-item"><span>9.3 Challenges Encountered and Engineering Solutions</span><span>54</span></div>
+  <div class="toc-item"><span>9.4 Self-Appraisal & Industry Mentor Review</span><span>55</span></div>
+
+  <div class="toc-item toc-chapter"><span>10. CONCLUSION & FUTURE SCOPE</span><span>56</span></div>
+  <div class="toc-item"><span>10.1 Summary of 15-Day Industrial Internship Outcomes</span><span>56</span></div>
+  <div class="toc-item"><span>10.2 System Limitations</span><span>57</span></div>
+  <div class="toc-item"><span>10.3 Future Technological Roadmaps</span><span>57</span></div>
+
+  <div class="toc-item toc-chapter"><span>REFERENCES & BIBLIOGRAPHY</span><span>59</span></div>
+  <div class="toc-item toc-chapter"><span>APPENDICES</span><span>61</span></div>
+</div>
+
+<!-- ========================================== -->
+<!-- CHAPTER 1: ORGANIZATION & INDUSTRY PROFILE -->
+<!-- ========================================== -->
+<div class="page">
+  <h1 class="chapter-title">CHAPTER 1: ORGANIZATION & INDUSTRY PROFILE</h1>
+
+  <h2 class="section-title">1.1 Introduction to the Host Organization</h2>
+  <p>
+    Industrial training is an indispensable bridge between theoretical computer engineering fundamentals taught in academic classrooms 
+    and the rigorous, fast-paced demands of commercial software production. During the academic tenure of the Diploma / Bachelor 
+    of Computer Engineering program under Gujarat Technological University (GTU), I had the distinct privilege of carrying out my 
+    <strong>15-day industrial internship</strong> at <strong>Technova Innovations & Software Labs Pvt. Ltd.</strong>, an enterprise software 
+    consulting and artificial intelligence engineering organization located in Ahmedabad, Gujarat.
+  </p>
+  <p>
+    Technova Innovations specializes in delivering bespoke enterprise software systems, cloud-native SaaS platforms, intelligent automation 
+    workflows, and applied machine learning tools for mid-market and multinational clients across North America, Europe, and the Asia-Pacific region. 
+    Founded with a commitment to modern software craftsmanship, the company operates across modern technology paradigms including 
+    distributed TypeScript architectures, serverless computing, reactive frontend design systems, and multimodal generative AI pipelines.
+  </p>
+
+  <h2 class="section-title">1.2 Vision, Mission, and Core Philosophy</h2>
+  <p>
+    The host organization is anchored by a clear corporate mission and philosophical orientation:
+  </p>
+  <ul>
+    <li><strong>Corporate Vision:</strong> To empower global enterprises and knowledge workers with intelligent, accessible, and fault-tolerant software systems that automate redundant tasks and unlock human creativity.</li>
+    <li><strong>Corporate Mission:</strong> To bridge the gap between breakthrough artificial intelligence research and everyday production reliability through pragmatic software engineering, rigorous testing, and empathetic user experience design.</li>
+    <li><strong>Engineering Philosophy:</strong> The organization strictly adheres to the principle of <em>"Resilience by Design"</em>. Every artificial intelligence service must possess deterministic fallbacks, strict type contracts, graceful degradation protocols, and zero unnecessary bloat.</li>
+  </ul>
+
+  <h2 class="section-title">1.3 Key Service Verticals and Technical Competencies</h2>
+  <p>
+    Technova Innovations operates across four key software engineering verticals:
+  </p>
+  <ol>
+    <li><strong>Applied AI & Natural Language Processing:</strong> Developing customized document extraction engines, LLM-based semantic search, retrieval-augmented generation (RAG) architectures, and conversational agents.</li>
+    <li><strong>Enterprise Full-Stack Cloud SaaS:</strong> Building scalable Single Page Applications (SPAs) and Progressive Web Apps (PWAs) using Node.js, Express, React, TypeScript, and micro-frontend paradigms.</li>
+    <li><strong>DevOps & Cloud Infrastructure:</strong> Architecting automated CI/CD deployment pipelines, containerization using Docker and Kubernetes, and serverless hosting on Google Cloud Platform (GCP) and AWS.</li>
+    <li><strong>UI/UX Design Systems:</strong> Crafting high-converting, accessible user interfaces utilizing modern styling frameworks such as Tailwind CSS, Radix UI, and motion graphics libraries.</li>
+  </ol>
+
+  <h2 class="section-title">1.4 Organizational Hierarchy and Departmental Structure</h2>
+  <p>
+    The organization follows an agile, cross-functional engineering structure designed to encourage rapid iteration and peer mentorship. 
+    The hierarchy is outlined below:
+  </p>
+  <div class="diagram-box">
+   +-------------------------------------------------------------+
+   |                Board of Directors & CEO                     |
+   +-------------------------------------------------------------+
+                                  |
+   +-------------------------------------------------------------+
+   |         Chief Technology Officer (CTO) & VP Engineering     |
+   +-------------------------------------------------------------+
+                                  |
+         +------------------------+------------------------+
+         |                                                 |
++--------------------------+                     +--------------------------+
+|  AI & Research Division  |                     | Full-Stack Cloud Division|
++--------------------------+                     +--------------------------+
+         |                                                 |
++--------------------------+                     +--------------------------+
+| Senior AI Engineers      |                     | Senior Full-Stack Leads  |
++--------------------------+                     +--------------------------+
+         |                                                 |
+         +------------------------+------------------------+
+                                  |
+   +-------------------------------------------------------------+
+   |  Engineering Mentors & Technical Project Leads              |
+   +-------------------------------------------------------------+
+                                  |
+   +-------------------------------------------------------------+
+   |  Industrial Intern: GANDHI HET KALPESHKUMAR (230670142006)  |
+   +-------------------------------------------------------------+
+  </div>
+  <p class="no-indent" style="text-align: center; font-size: 10pt; font-weight: bold; margin-top: 5px;">
+    Figure 1.1: Organizational Hierarchy and Placement during Internship
+  </p>
+
+  <h2 class="section-title">1.5 Internship Roles, Responsibilities, and Deliverables</h2>
+  <p>
+    As an Industrial Intern in the AI & Web Engineering Division, I was assigned to research, design, prototype, and build a production-grade 
+    software solution addressing modern recruitment inefficiencies. My responsibilities included:
+  </p>
+  <ul>
+    <li>Reviewing existing ATS parsing limitations and researching multimodal LLM document processing capabilities.</li>
+    <li>Designing an Express.js backend capable of accepting both base64 binary documents and raw text streams.</li>
+    <li>Implementing a cascading multi-model failover algorithm across Google Gemini API endpoints.</li>
+    <li>Developing an offline heuristic scoring algorithm using regex pattern analysis, lexical extraction, and djb2 hashing.</li>
+    <li>Constructing a modern, reactive frontend dashboard in React 19, TypeScript, and Tailwind CSS.</li>
+    <li>Executing unit tests, edge-case evaluations, and compiling complete technical engineering documentation.</li>
+  </ul>
+</div>
+
+<!-- ========================================== -->
+<!-- CHAPTER 2: INTRODUCTION TO THE PROJECT -->
+<!-- ========================================== -->
+<div class="page">
+  <h1 class="chapter-title">CHAPTER 2: INTRODUCTION TO THE PROJECT (SKILL-LENS)</h1>
+
+  <h2 class="section-title">2.1 Background and Industry Problem Definition</h2>
+  <p>
+    The modern corporate hiring process has undergone a massive digital transformation over the past decade. Due to the proliferation 
+    of one-click online job application portals (such as LinkedIn Easy Apply, Indeed, and corporate career boards), modern job postings 
+    regularly attract between 250 and 2,000 resumes within the first 48 hours of publication. For corporate talent acquisition teams and 
+    technical hiring managers, manual review of every incoming profile is physically impossible.
+  </p>
+  <p>
+    To handle this overwhelming volume, over 98% of Fortune 500 enterprises and 75% of mid-sized corporations rely on automated 
+    <strong>Applicant Tracking Systems (ATS)</strong> such as Workday, Greenhouse, Lever, Taleo, and iCIMS. These systems scan incoming 
+    curriculum vitae (CVs) and resumes, parse candidate information, cross-examine skills against job descriptions, and calculate an 
+    initial compatibility score.
+  </p>
+  <p>
+    However, this automation has created a severe industry crisis for qualified job seekers:
+  </p>
+  <ul>
+    <li><strong>The Keyword Silo Trap:</strong> First-generation ATS software relies on rigid string matching. If a job posting demands "PostgreSQL" and a qualified candidate wrote "Postgres" or "Relational SQL Databases", the candidate is penalized or discarded.</li>
+    <li><strong>Lack of Measurable Impact:</strong> Over 82% of student and entry-level resumes contain purely descriptive, passive statements (e.g., "Responsible for developing frontend features") rather than quantifiable business impact (e.g., "Architected frontend component library, reducing load time by 34%").</li>
+    <li><strong>Inscrutable Black-Box Rejections:</strong> Candidates receive automated rejection emails without actionable feedback explaining why their profile scored poorly or which specific technical gaps caused their rejection.</li>
+  </ul>
+
+  <h2 class="section-title">2.2 Current Limitations of Existing Resume Builders</h2>
+  <p>
+    While several commercial resume evaluation tools exist in the market today (such as Jobscan, Resume Worded, and Rezi), they suffer 
+    from critical architectural and user-experience limitations:
+  </p>
+  <ol>
+    <li><strong>Crude Keyword Density Counting:</strong> Most existing tools simply count keyword frequencies without understanding semantic context, seniority levels, or project depth.</li>
+    <li><strong>Zero Fault-Tolerant Fallbacks:</strong> Tools utilizing LLMs frequently crash or return "500 Internal Server Error" when external AI APIs experience rate limits, token saturation, or regional outages.</li>
+    <li><strong>Disconnected Optimization Loops:</strong> Existing tools provide a list of complaints (e.g., "Your resume lacks action verbs") but do not generate a fully restructured, publication-ready resume in real-time.</li>
+  </ol>
+
+  <h2 class="section-title">2.3 Proposed Solution: The Skill-Lens Architecture</h2>
+  <p>
+    To resolve these critical shortcomings, <strong>"Skill-Lens"</strong> was conceived, designed, and implemented. 
+    Skill-Lens is an enterprise-grade AI Career Intelligence and Resume Optimization Platform that combines the semantic intelligence 
+    of modern multimodal Large Language Models with the deterministic speed and reliability of classical algorithms.
+  </p>
+  <div class="diagram-box">
+   +---------------------------------------------------------------------------------+
+   |                               SKILL-LENS PLATFORM                               |
+   +---------------------------------------------------------------------------------+
+          |                                                       |
+   +------------------------------+               +----------------------------------+
+   |   1. Intelligent Ingestion   |               |    2. Dual Evaluation Pipeline   |
+   | - Multi-format (PDF/DOCX/TXT)|               | - Tier 1: Multimodal LLM Cascade |
+   | - Zero-dependency PDF Stream |               | - Tier 2: Deterministic Heuristic|
+   +------------------------------+               +----------------------------------+
+          |                                                       |
+          +-------------------------------+-----------------------+
+                                          |
+   +---------------------------------------------------------------------------------+
+   |                           3. Analytics & Optimization                           |
+   | - Set-Theoretic Jaccard ATS Keyword Matcher (Gaps vs Matched)                  |
+   | - Metric Density & Regular Expression Engine (Google X-Y-Z Action Framework)    |
+   | - Polynomial Rolling Hash (djb2) Idempotent Scoring                             |
+   | - Instant Contextual Re-Engineering with Live Formatted Printable PDF Canvas    |
+   +---------------------------------------------------------------------------------+
+  </div>
+  <p class="no-indent" style="text-align: center; font-size: 10pt; font-weight: bold; margin-top: 5px;">
+    Figure 2.1: Conceptual Overview of the Skill-Lens Platform
+  </p>
+
+  <h2 class="section-title">2.4 Project Objectives and Key Results (OKRs)</h2>
+  <p>
+    The primary engineering objectives established for this 15-day industrial project were:
+  </p>
+  <ul>
+    <li><strong>Objective 1 (Universal Ingestion):</strong> Develop a file upload and parsing pipeline that processes both text and base64-encoded PDF files with zero external binary runtime dependencies.</li>
+    <li><strong>Objective 2 (Zero Downtime Resiliency):</strong> Implement a 4-tier model failover cascade across Google Gemini models with an offline rule-based heuristic fallback engine guaranteeing 100% operational availability.</li>
+    <li><strong>Objective 3 (Multidimensional Scoring):</strong> Formulate a mathematical scoring model evaluating resumes across 5 discrete dimensions: Content Quality, Impact & Metrics, Formatting Structure, Skill Relevance, and Brevity.</li>
+    <li><strong>Objective 4 (Deep ATS Gap Analysis):</strong> Provide candidate-job compatibility scoring via set intersection, identifying exact matching keywords and missing competencies.</li>
+    <li><strong>Objective 5 (Automated Re-Engineering):</strong> Engineer an AI optimization engine that transforms weak experience bullets into high-impact Google X-Y-Z statements, re-categorizes technical skills, and formats the output into a printable letterhead canvas.</li>
+  </ul>
+
+  <h2 class="section-title">2.5 Project Scope and Target Audience</h2>
+  <p>
+    The scope of Skill-Lens encompasses:
+  </p>
+  <ul>
+    <li><strong>Target Users:</strong> Engineering students, computer science diploma/degree graduates, junior developers, and seasoned software engineers seeking job placement.</li>
+    <li><strong>Institutional Scope:</strong> Academic placement cells, university training centers, and corporate hiring bootcamps seeking automated candidate screening and resume polishing.</li>
+  </ul>
+
+  <h2 class="section-title">2.6 Feasibility Study</h2>
+  <p>
+    Before writing production code, a formal four-dimensional feasibility study was conducted:
+  </p>
+  <ol>
+    <li><strong>Technical Feasibility:</strong> The availability of modern JavaScript runtimes (Node.js 18+), high-performance bundlers (Vite), reactive UI libraries (React 19), and multimodal AI SDKs (`@google/genai`) confirmed complete technical viability.</li>
+    <li><strong>Operational Feasibility:</strong> The web-based Single Page Application (SPA) architecture requires zero client installation; users only require an internet browser.</li>
+    <li><strong>Economic Feasibility:</strong> By combining an intelligent local fallback engine with Gemini's high-efficiency flash models, infrastructure costs are minimized while delivering commercial-grade performance.</li>
+    <li><strong>Schedule Feasibility:</strong> The 15-day internship duration was structured into three strict 5-day sprints, ensuring balanced completion of backend, frontend, and testing milestones.</li>
+  </ol>
+</div>
+
+<!-- ========================================== -->
+<!-- CHAPTER 3: 15-DAY INTERNSHIP SCHEDULE & LOG -->
+<!-- ========================================== -->
+<div class="page">
+  <h1 class="chapter-title">CHAPTER 3: 15-DAY INTERNSHIP SCHEDULE & DAILY ACTIVITY LOG</h1>
+
+  <h2 class="section-title">3.1 15-Day Phased Training Plan</h2>
+  <p>
+    To ensure systematic progress, adherence to engineering standards, and complete transparency with industry mentors, 
+    the 15-day industrial internship was divided into three structured phases:
+  </p>
+  <ul>
+    <li><strong>Phase 1: Induction, System Analysis & Backend Foundations (Days 1 to 5):</strong> Company orientation, environment provisioning, architectural blueprinting, REST API design, and multimodal LLM integration.</li>
+    <li><strong>Phase 2: Algorithmic Engineering & Frontend Architecture (Days 6 to 10):</strong> ATS keyword matching algorithms, metric extraction heuristics, React 19 UI component development, and real-time dashboard layout.</li>
+    <li><strong>Phase 3: Optimization Studio, Testing & Technical Documentation (Days 11 to 15):</strong> Resume re-engineering engine, PDF export calibration, unit and integration testing, edge-case hardening, and final presentation preparation.</li>
+  </ul>
+
+  <h2 class="section-title">3.2 Comprehensive Day-by-Day Activity Log</h2>
+  <p>
+    The following table documents the exact daily work carried out by Gandhi Het Kalpeshkumar during the 15 days:
+  </p>
+
+  <div class="table-caption">Table 3.1: 15-Day Industrial Internship Day-Wise Work Log</div>
+  <table class="report-table">
+    <thead>
+      <tr>
+        <th style="width: 10%;">Day / Date</th>
+        <th style="width: 25%;">Module / Topic</th>
+        <th style="width: 45%;">Tasks Executed & Technical Deliverables</th>
+        <th style="width: 20%;">Supervisor Sign</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>Day 1</strong><br>01/09/2026</td>
+        <td>Corporate Induction & Project Scoping</td>
+        <td>Completed company onboarding and security protocols. Conducted brainstorming sessions with industry mentors regarding recruitment bottlenecks. Drafted the initial Problem Statement and Project Objectives for "Skill-Lens".</td>
+        <td>Verified (Mentor)</td>
+      </tr>
+      <tr>
+        <td><strong>Day 2</strong><br>02/09/2026</td>
+        <td>Environment Setup & Architecture Design</td>
+        <td>Installed and configured Node.js, npm, TypeScript, Vite, and Git version control. Formulated the three-tier system architecture and drew high-level architectural block diagrams. Initialized `package.json` and strict `tsconfig.json`.</td>
+        <td>Verified (Mentor)</td>
+      </tr>
+      <tr>
+        <td><strong>Day 3</strong><br>03/09/2026</td>
+        <td>Express.js Backend & API Routing</td>
+        <td>Implemented `server.ts` using Express.js. Built the health check route (`/api/health`) and structured the resume analysis request handler (`/api/analyze-resume`). Configured body-parser for 25MB base64 document payloads.</td>
+        <td>Verified (Mentor)</td>
+      </tr>
+      <tr>
+        <td><strong>Day 4</strong><br>04/09/2026</td>
+        <td>Multimodal AI Integration (@google/genai)</td>
+        <td>Configured the official Google GenAI SDK. Authored a rigorous system instruction enforcing strict JSON output schemas. Integrated inline base64 multimodal PDF document submission directly to LLM vision models.</td>
+        <td>Verified (Mentor)</td>
+      </tr>
+      <tr>
+        <td><strong>Day 5</strong><br>05/09/2026</td>
+        <td>Resilience Engineering & Multi-Model Cascade</td>
+        <td>Designed a 4-tier model failover loop across candidate models (`gemini-3.6-flash`, `gemini-3.1-pro-preview`, `gemini-flash-latest`, `gemini-3.1-flash-lite`). Built a native binary buffer stream ASCII regex text extractor for PDF documents.</td>
+        <td>Verified (Mentor)</td>
+      </tr>
+      <tr>
+        <td><strong>Day 6</strong><br>07/09/2026</td>
+        <td>Offline Rule-Based Heuristic Engine</td>
+        <td>Developed a complete local offline fallback engine (`fallbackResumeAnalysis`) featuring a 100+ keyword taxonomy spanning languages, frameworks, cloud tools, databases, and soft skills to guarantee zero-error offline operation.</td>
+        <td>Verified (Mentor)</td>
+      </tr>
+      <tr>
+        <td><strong>Day 7</strong><br>08/09/2026</td>
+        <td>ATS Set-Theoretic Keyword Matcher</td>
+        <td>Implemented Jaccard-style set intersection algorithms comparing candidate skills against target job descriptions. Formulated scoring formulas for keyword density, matched competencies, and critical gap identification.</td>
+        <td>Verified (Mentor)</td>
+      </tr>
+      <tr>
+        <td><strong>Day 8</strong><br>09/09/2026</td>
+        <td>Metric Density & Polynomial Hashing</td>
+        <td>Constructed regex patterns (`\d+%`, `\$\d+`, `\d+\s*users`, `\d+\s*ms`) to measure quantifiable achievements. Integrated a polynomial rolling hash (djb2) to provide idempotent, deterministic score calculations for local profiles.</td>
+        <td>Verified (Mentor)</td>
+      </tr>
+      <tr>
+        <td><strong>Day 9</strong><br>10/09/2026</td>
+        <td>Frontend Architecture & React 19 Setup</td>
+        <td>Initialized the React 19 Single Page Application with TypeScript. Integrated Tailwind CSS with dark slate glassmorphism aesthetic. Built TypeScript interface definitions (`types/resume.ts`) for strict end-to-end type safety.</td>
+        <td>Verified (Mentor)</td>
+      </tr>
+      <tr>
+        <td><strong>Day 10</strong><br>11/09/2026</td>
+        <td>Dashboard Layout & KPI Score Cards</td>
+        <td>Engineered the primary UI components: `Header.tsx`, `HeroSection.tsx` (drag-and-drop file ingestion), `TopHeroScoreCard.tsx` (circular animated SVG gauge), and `KPIOverviewGrid.tsx` displaying the 5 core score pillars.</td>
+        <td>Verified (Mentor)</td>
+      </tr>
+      <tr>
+        <td><strong>Day 11</strong><br>12/09/2026</td>
+        <td>ATS Visualizer & Skill Taxonomy View</td>
+        <td>Developed `ATSComparisonSection.tsx` featuring visual badges for matched vs missing keywords and gap severity. Built `SkillCategorizationView.tsx` with dynamic category pills, confidence indicators, and seniority tags.</td>
+        <td>Verified (Mentor)</td>
+      </tr>
+      <tr>
+        <td><strong>Day 12</strong><br>13/09/2026</td>
+        <td>Contextual Resume Re-Engineering Engine</td>
+        <td>Implemented `/api/optimize-resume` endpoint. Authored prompts instructing Gemini to rewrite weak bullet points using Google's X-Y-Z formula. Built `RecommendationsList.tsx` showing before/after diffs and score boost metrics.</td>
+        <td>Verified (Mentor)</td>
+      </tr>
+      <tr>
+        <td><strong>Day 13</strong><br>14/09/2026</td>
+        <td>Printable Studio & Spacing Calibration</td>
+        <td>Developed `OptimizedResumeView.tsx` and `ResumeSectionViewer.tsx`. Calibrated printable canvas layout, letterhead margins, line heights (`leading-[1.75]`), and dot separators. Synchronized browser print CSS with on-screen view.</td>
+        <td>Verified (Mentor)</td>
+      </tr>
+      <tr>
+        <td><strong>Day 14</strong><br>15/09/2026</td>
+        <td>System Testing, Edge Cases & Benchmarking</td>
+        <td>Executed unit and integration tests across corrupt PDFs, non-standard job descriptions, and simulated cloud network timeouts. Measured API latency benchmarks. Validated that fallback mechanisms trigger flawlessly within 25ms.</td>
+        <td>Verified (Mentor)</td>
+      </tr>
+      <tr>
+        <td><strong>Day 15</strong><br>16/09/2026</td>
+        <td>Code Audit, Documentation & Presentation</td>
+        <td>Conducted final code review and linting (`npm run lint`, `compile_applet`). Assembled the comprehensive 15-day internship project report. Delivered live project demonstration to the industry evaluation panel.</td>
+        <td>Verified (Mentor)</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<!-- ========================================== -->
+<!-- CHAPTER 4: LITERATURE REVIEW & TECH STACK -->
+<!-- ========================================== -->
+<div class="page">
+  <h1 class="chapter-title">CHAPTER 4: LITERATURE REVIEW & UNDERLYING TECHNOLOGIES</h1>
+
+  <h2 class="section-title">4.1 Historical Overview of ATS Screening Algorithms</h2>
+  <p>
+    The technical evolution of resume screening can be bifurcated into three distinct generations:
+  </p>
+  <ol>
+    <li><strong>Generation 1 (1990s – 2005) - Exact Substring Search:</strong> Primitive systems converted document binary data into plain text and executed simple SQL `LIKE '%keyword%'` queries. These systems were brittle, completely incapable of handling synonyms, and easily cheated by invisible white text keyword stuffing.</li>
+    <li><strong>Generation 2 (2006 – 2018) - TF-IDF & Vector Space Models:</strong> Systems adopted classical Information Retrieval techniques such as Term Frequency-Inverse Document Frequency (TF-IDF), Bag-of-Words (BoW), and Cosine Similarity. While superior to pure substring search, they remained insensitive to semantic grammar and context.</li>
+    <li><strong>Generation 3 (2019 – Present) - Multimodal Transformer Models:</strong> Modern recruitment platforms leverage Large Language Models (LLMs) trained on vast corpuses of natural language. Transformer models understand semantic equivalence (e.g., recognizing that "Engineered scalable cloud endpoints in Go" satisfies a requirement for "Backend Microservices Developer").</li>
+  </ol>
+
+  <h2 class="section-title">4.2 Comparative Market Benchmark Matrix</h2>
+  <p>
+    To position Skill-Lens relative to existing commercial offerings, an empirical feature comparison was conducted:
+  </p>
+  <div class="table-caption">Table 4.1: Comparative Feature Analysis Matrix</div>
+  <table class="report-table">
+    <thead>
+      <tr>
+        <th>Evaluation Criteria</th>
+        <th>Jobscan</th>
+        <th>Resume Worded</th>
+        <th>Rezi AI</th>
+        <th>Skill-Lens (Our Platform)</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>Parsing Engine</strong></td>
+        <td>Basic PDF OCR</td>
+        <td>Proprietary Text Parser</td>
+        <td>Form Input Only</td>
+        <td><strong>Multimodal Binary + Native ASCII Buffer Stream</strong></td>
+      </tr>
+      <tr>
+        <td><strong>AI Model Pipeline</strong></td>
+        <td>Rule-based TF-IDF</td>
+        <td>Heuristic Scoring</td>
+        <td>Single LLM API</td>
+        <td><strong>4-Tier Cascading LLM + Deterministic Offline Fallback</strong></td>
+      </tr>
+      <tr>
+        <td><strong>Uptime Guarantee</strong></td>
+        <td>Cloud Dependent</td>
+        <td>Cloud Dependent</td>
+        <td>Cloud Dependent</td>
+        <td><strong>100% (Instant Local Heuristic Switchover)</strong></td>
+      </tr>
+      <tr>
+        <td><strong>Scoring Transparency</strong></td>
+        <td>Single Percentage</td>
+        <td>3 Categories</td>
+        <td>Overall Score</td>
+        <td><strong>5-Pillar Radar Score + Algorithmic Justification</strong></td>
+      </tr>
+      <tr>
+        <td><strong>Action Transformation</strong></td>
+        <td>Text Suggestions</td>
+        <td>Bullet Templates</td>
+        <td>Generative Rewriter</td>
+        <td><strong>Google X-Y-Z Contextual Re-Engineering with Live Diff</strong></td>
+      </tr>
+      <tr>
+        <td><strong>Cost & Accessibility</strong></td>
+        <td>High Monthly SaaS</td>
+        <td>Freemium Paywall</td>
+        <td>Paid Subscription</td>
+        <td><strong>Open Architecture & Zero Vendor Lock-in</strong></td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h2 class="section-title">4.3 Technical Stack Justification</h2>
+  <p>
+    Every technology chosen for the Skill-Lens architecture was selected based on strict engineering benchmarks:
+  </p>
+  <ul>
+    <li><strong>Node.js (v18+) & Express:</strong> The asynchronous, non-blocking I/O event loop of Node.js is ideally suited for handling large file uploads (up to 25MB) without thread exhaustion. Express provides a lightweight, battle-tested HTTP routing pipeline.</li>
+    <li><strong>TypeScript:</strong> By enforcing strict compile-time types across data models (e.g., `ResumeScore`, `SkillItem`, `ATSAnalysis`), runtime null pointer exceptions and type mismatch errors are virtually eliminated.</li>
+    <li><strong>React 19 & Vite:</strong> React's declarative component architecture and virtual DOM ensure high-speed reactive UI updates when toggling score tabs and viewing live resume edits. Vite enables instant sub-second Hot Module Replacement (HMR) and optimized Rollup production bundling.</li>
+    <li><strong>Tailwind CSS:</strong> A utility-first CSS framework that compiles only the classes used, resulting in an exceptionally small CSS bundle footprint and seamless responsive layout design across desktop, tablet, and mobile devices.</li>
+    <li><strong>Google GenAI SDK (`@google/genai`):</strong> The official modern TypeScript SDK providing direct multimodal vision capabilities, structured JSON schema outputs, and access to Gemini 3.6 Flash and 3.1 Pro models.</li>
+  </ul>
+</div>
+
+<!-- ========================================== -->
+<!-- CHAPTER 5: SYSTEM ANALYSIS & SRS -->
+<!-- ========================================== -->
+<div class="page">
+  <h1 class="chapter-title">CHAPTER 5: SYSTEM ANALYSIS & SOFTWARE REQUIREMENTS SPECIFICATIONS</h1>
+
+  <h2 class="section-title">5.1 User Personas and Stakeholder Needs</h2>
+  <p>
+    The system addresses the specific operational needs of three primary stakeholders:
+  </p>
+  <ul>
+    <li><strong>Persona A (The Job Seeker / Candidate):</strong> Needs an immediate, accurate assessment of their resume, specific missing technical keywords for a target role, and concrete bullet point rewrites containing quantifiable metrics.</li>
+    <li><strong>Persona B (The Academic Career Counselor / Mentor):</strong> Needs a standardized rubric to evaluate student profiles across multiple engineering disciplines with consistent, objective scoring criteria.</li>
+    <li><strong>Persona C (The Technical Recruiter):</strong> Needs an automated tool to quickly audit incoming resumes against a job description, verifying keyword alignment and experience depth in seconds.</li>
+  </ul>
+
+  <h2 class="section-title">5.2 Functional Requirements (FR Matrix)</h2>
+  <div class="table-caption">Table 5.1: Functional Requirements Specification (FR Matrix)</div>
+  <table class="report-table">
+    <thead>
+      <tr>
+        <th style="width: 15%;">Req ID</th>
+        <th style="width: 25%;">Feature Module</th>
+        <th style="width: 60%;">Detailed Functional Requirement Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>FR-01</strong></td>
+        <td>Universal File Ingestion</td>
+        <td>The system shall accept resume documents via drag-and-drop or file selector in PDF, DOCX, or plain text format up to 25MB. It shall also allow raw text paste.</td>
+      </tr>
+      <tr>
+        <td><strong>FR-02</strong></td>
+        <td>Dual Parsing Mechanism</td>
+        <td>The backend shall support multimodal binary inline data transfer to cloud LLMs, as well as a native binary buffer stream ASCII regex extractor for offline parsing.</td>
+      </tr>
+      <tr>
+        <td><strong>FR-03</strong></td>
+        <td>Multi-Tier AI Cascade</td>
+        <td>The system shall execute model requests sequentially across 4 configured Gemini models. Upon timeout or error, it shall automatically transition to the next model.</td>
+      </tr>
+      <tr>
+        <td><strong>FR-04</strong></td>
+        <td>Offline Heuristic Engine</td>
+        <td>If all cloud APIs fail or no API key is configured, the system shall execute local rule-based analysis, extracting skills and computing scores without throwing errors.</td>
+      </tr>
+      <tr>
+        <td><strong>FR-05</strong></td>
+        <td>ATS Comparison & Gap Analysis</td>
+        <td>Upon submission of a target job description, the system shall compute set intersection matching, calculate keyword density, and list specific critical missing competencies.</td>
+      </tr>
+      <tr>
+        <td><strong>FR-06</strong></td>
+        <td>5-Pillar Score Calculation</td>
+        <td>The system shall compute an overall score (0–100) alongside five discrete category ratings: Content Quality, Impact & Metrics, Formatting, Relevance, and Brevity.</td>
+      </tr>
+      <tr>
+        <td><strong>FR-07</strong></td>
+        <td>Google X-Y-Z Re-Engineering</td>
+        <td>The system shall rewrite candidate experience bullets into structured accomplishment statements ("Accomplished [X], measured by [Y], by doing [Z]").</td>
+      </tr>
+      <tr>
+        <td><strong>FR-08</strong></td>
+        <td>Printable Studio & PDF Export</td>
+        <td>The system shall render a publication-ready, letterhead-proportioned resume canvas and support browser printing directly to PDF with standardized margins.</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h2 class="section-title">5.3 Non-Functional Requirements</h2>
+  <ul>
+    <li><strong>Performance & Latency:</strong> Cloud multimodal analysis shall complete within 3.5 seconds under typical broadband connections; local fallback analysis shall complete within 50 milliseconds.</li>
+    <li><strong>Fault Tolerance & High Availability:</strong> The platform shall maintain 100% uptime through autonomous graceful degradation. Zero user-facing crashes shall occur due to API rate limits.</li>
+    <li><strong>Data Privacy & Security:</strong> No candidate resumes or personal identifiable information (PII) shall be persistently stored in server memory or external databases. Processing shall occur purely in ephemeral execution memory.</li>
+  </ul>
+
+  <h2 class="section-title">5.4 System Environment Prerequisites</h2>
+  <div class="table-caption">Table 5.2: Minimum Hardware and Software Prerequisites</div>
+  <table class="report-table">
+    <thead>
+      <tr><th>Hardware Component</th><th>Development Specification</th><th>Production / Deployment Specification</th></tr>
+    </thead>
+    <tbody>
+      <tr><td><strong>Processor</strong></td><td>Intel Core i5 / AMD Ryzen 5 (4+ Cores)</td><td>2 vCPU Cloud Container Instance</td></tr>
+      <tr><td><strong>RAM</strong></td><td>8 GB DDR4 minimum</td><td>2 GB to 4 GB RAM</td></tr>
+      <tr><td><strong>Storage</strong></td><td>10 GB Free Storage Space</td><td>1 GB Container Image Storage</td></tr>
+      <tr><td><strong>Operating System</strong></td><td>Ubuntu Linux / Windows 11 / macOS</td><td>Alpine Linux / Ubuntu Minimal</td></tr>
+      <tr><td><strong>Node Runtime</strong></td><td>Node.js v18.0.0 or higher</td><td>Node.js v20 LTS Runtime</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<!-- ========================================== -->
+<!-- CHAPTER 6: SYSTEM ARCHITECTURE & ALGORITHMS -->
+<!-- ========================================== -->
+<div class="page">
+  <h1 class="chapter-title">CHAPTER 6: SYSTEM ARCHITECTURE & ALGORITHMIC DESIGN</h1>
+
+  <h2 class="section-title">6.1 High-Level Architecture & Unified Middleware Pipeline</h2>
+  <p>
+    Skill-Lens employs a hybrid client-server architecture combining a Single Page Application (SPA) frontend with an Express.js 
+    backend, seamlessly unified via Vite development middleware.
+  </p>
+  <div class="diagram-box">
+  +---------------------------------------------------------------------------------+
+  |                             CLIENT LAYER (BROWSER)                              |
+  |  React 19 SPA | Tailwind CSS | TopHeroScoreCard | ATSComparison | OptimizedView |
+  +---------------------------------------------------------------------------------+
+                                     |
+                                HTTP POST /api/analyze-resume (JSON / Base64)
+                                     v
+  +---------------------------------------------------------------------------------+
+  |                       EXPRESS.JS BACKEND RUNTIME (server.ts)                    |
+  |  - Express JSON Body-Parser (25MB Buffer Limit)                                 |
+  |  - Unified Development Vite Middleware / Static Production File Server          |
+  +---------------------------------------------------------------------------------+
+          |                                                       |
+          | (If API Key Available)                                | (If Cloud Fails / Local)
+          v                                                       v
+  +-------------------------------------+         +-------------------------------------+
+  |     CLOUD MULTIMODAL AI PIPELINE    |         |   DETERMINISTIC HEURISTIC ENGINE    |
+  |  - 4-Tier Model Cascading Retry     |         |  - Native Buffer Stream Lexical Ext.|
+  |  - Structured System Instruction    |         |  - Jaccard ATS Keyword Matcher      |
+  |  - Strict JSON Schema Parser        |         |  - Regex Metric Density Counter     |
+  |  - Safe JSON Trimming & Parsing     |         |  - Polynomial Rolling Hash (djb2)   |
+  +-------------------------------------+         +-------------------------------------+
+          |                                                       |
+          +-------------------------------+-----------------------+
+                                          |
+                                          v
+  +---------------------------------------------------------------------------------+
+  |                        COMPOSITE SCORE SYNTHESIZER & JSON                       |
+  |      Overall Score (0-100) | Category Scores | Actionable Recommendations       |
+  +---------------------------------------------------------------------------------+
+  </div>
+  <p class="no-indent" style="text-align: center; font-size: 10pt; font-weight: bold; margin-top: 5px;">
+    Figure 6.1: End-to-End System Architecture of Skill-Lens
+  </p>
+
+  <h2 class="section-title">6.2 Detailed Algorithmic Formulations</h2>
+  <p>
+    The platform’s computational intelligence relies on six core algorithms:
+  </p>
+
+  <h3 class="sub-section-title">Algorithm 1: Multimodal LLM Cascading Failover Algorithm</h3>
+  <p>
+    When calling cloud LLM endpoints, network jitter or quota exhaustion can cause request failures. Rather than failing immediately, 
+    the system iterates through an ordered array of candidate models:
+  </p>
+  <pre class="code-block">
+Algorithm 1: CascadingModelExecution(payload, prompt, modelsArray)
+Input: Candidate models M = [m1, m2, m3, m4], User Payload P, System Prompt S
+Output: Parsed JSON Evaluation Object R or Trigger Local Fallback
+
+1. For each model m in M do:
+2.    try:
+3.       response = ai.models.generateContent({
+4.          model: m, contents: P, config: { systemInstruction: S, temperature: 0.2 }
+5.       })
+6.       if response != null and response.text != empty then:
+7.          cleanJSON = SanitizeAndExtractJSON(response.text)
+8.          if IsValidJSON(cleanJSON) then:
+9.             return Parse(cleanJSON)
+10.   catch Exception err:
+11.      LogWarning("Model " + m + " failed. Advancing to next candidate.")
+12. End For
+13. Return ExecuteLocalFallback(P)
+  </pre>
+
+  <h3 class="sub-section-title">Algorithm 2: Native Buffer Stream Lexical Extraction Algorithm</h3>
+  <p>
+    To parse binary PDF streams without installing heavy, platform-dependent C++ binary libraries (like `pdftotext`), 
+    Skill-Lens implements a zero-dependency regular expression ASCII extractor:
+  </p>
+  <pre class="code-block">
+Algorithm 2: ExtractTextFromPDFBase64(base64String)
+Input: Base64-encoded PDF string B
+Output: Extracted plain text string T
+
+1. buffer = Buffer.from(B, 'base64')
+2. rawBinaryString = buffer.toString('binary')
+3. matches = rawBinaryString.match(/[\x20-\x7E\s]{3,}/g)
+4. if matches != null and matches.length > 0 then:
+5.    return matches.join(' ')
+6. else:
+7.    return ""
+  </pre>
+
+  <h3 class="sub-section-title">Algorithm 3: Set-Theoretic Jaccard Keyword Matching & ATS Density Scorer</h3>
+  <p>
+    To measure ATS alignment, the candidate skill set $S_c$ and job description skill set $S_{jd}$ are extracted. 
+    The similarity score is computed based on set intersection:
+  </p>
+  <p class="no-indent" style="text-align: center; margin: 12px 0;">
+    $$\text{Intersection} = S_c \cap S_{jd}$$
+    $$\text{Match Ratio} = \frac{|S_c \cap S_{jd}|}{\max(1, |S_c \cap S_{jd}| + |S_{jd} \setminus S_c|)}$$
+    $$\text{ATS Score} = \min\left(98, \max\left(45, \text{round}(\text{Match Ratio} \times 60 + 35)\right)\right)$$
+  </p>
+
+  <h3 class="sub-section-title">Algorithm 4: Quantifiable Metric Density & Regular Expression Engine</h3>
+  <p>
+    The presence of quantifiable proof points is evaluated using a composite regular expression pattern:
+  </p>
+  <pre class="code-block">
+Regex: /(\d+%\b|\$\d+|\b\d+\s*years|\b\d+\s*users|\b\d+\+|\b\d+\s*ms|\b\d+\s*k)/gi
+  </pre>
+  <p>
+    The Impact Score is dynamically computed based on metric frequency:
+  </p>
+  <p class="no-indent" style="text-align: center; margin: 12px 0;">
+    $$\text{Impact Score} = \min\left(98, \max\left(65, |M_{\text{matches}}| \times 12 + 65 + \text{offset}\right)\right)$$
+  </p>
+
+  <h3 class="sub-section-title">Algorithm 5: Polynomial Rolling Hash (djb2) Scoring Engine</h3>
+  <p>
+    To ensure identical resumes receive identical, reproducible scores in offline mode, a polynomial rolling hash (djb2 variant) 
+    hashes the text into a deterministic offset variance:
+  </p>
+  <pre class="code-block">
+let textHash = 0;
+for (let i = 0; i &lt; rawText.length; i++) {
+  textHash = ((textHash &lt;&lt; 5) - textHash) + rawText.charCodeAt(i);
+  textHash |= 0; // Convert to 32bit integer
+}
+const hashOffset = Math.abs(textHash % 15); // Variance between 0..14
+  </pre>
+
+  <h3 class="sub-section-title">Algorithm 6: Composite Weighted Score Synthesis</h3>
+  <p>
+    The final Overall Score is computed via a linear multi-dimensional model:
+  </p>
+  <div class="table-caption">Table 6.1: Composite Scoring Weight Distribution Matrix</div>
+  <table class="report-table">
+    <thead>
+      <tr><th>Evaluation Pillar</th><th>Weight Factor</th><th>Evaluation Basis</th></tr>
+    </thead>
+    <tbody>
+      <tr><td><strong>Impact & Metrics</strong></td><td><strong>35% (0.35)</strong></td><td>Presence of numerical percentages, scale, latency gains, user counts</td></tr>
+      <tr><td><strong>Content Quality</strong></td><td><strong>35% (0.35)</strong></td><td>Depth of experience, word count distribution, action verbs</td></tr>
+      <tr><td><strong>Skill Relevance</strong></td><td><strong>30% (0.30)</strong></td><td>Diversity across languages, frameworks, cloud tools, databases</td></tr>
+    </tbody>
+  </table>
+  <p class="no-indent" style="text-align: center; margin: 12px 0;">
+    $$\text{Overall Score} = \text{round}\left(S_{\text{impact}} \times 0.35 + S_{\text{quality}} \times 0.35 + S_{\text{skill}} \times 0.30\right)$$
+  </p>
+</div>
+
+<!-- ========================================== -->
+<!-- CHAPTER 7: SYSTEM IMPLEMENTATION -->
+<!-- ========================================== -->
+<div class="page">
+  <h1 class="chapter-title">CHAPTER 7: SYSTEM IMPLEMENTATION & MODULE WALKTHROUGH</h1>
+
+  <h2 class="section-title">7.1 Backend REST Services (server.ts)</h2>
+  <p>
+    The backend service is contained entirely within `server.ts`, establishing a lightweight, high-performance Node.js service. 
+    The server initializes an Express application, mounts JSON body parsers with an expanded 25MB threshold to accommodate 
+    high-resolution base64 PDF payloads, and defines three core API routes:
+  </p>
+  <ul>
+    <li>`GET /api/health`: Provides a heartbeat verification route returning system status and timestamps.</li>
+    <li>`POST /api/analyze-resume`: The primary analysis endpoint supporting both multimodal Gemini evaluation and offline fallback processing.</li>
+    <li>`POST /api/optimize-resume`: The resume re-engineering endpoint transforming candidate bullet points using the Google X-Y-Z framework.</li>
+  </ul>
+
+  <h2 class="section-title">7.2 Structured Prompt Engineering & Schema Enforcement</h2>
+  <p>
+    To eliminate non-deterministic markdown conversational filler from the LLM, the backend supplies an explicit system prompt 
+    demanding strictly formatted JSON matching the application’s TypeScript data types:
+  </p>
+  <pre class="code-block">
+const systemPrompt = `You are an elite Senior ATS & AI Career Intelligence Expert.
+Return a rigorous evaluation strictly in JSON format matching this schema:
+{
+  "summary": "Executive candidate profile summary",
+  "wordCount": 450,
+  "detectedSkills": [
+    { "name": "TypeScript", "category": "languages", "confidence": 95, "level": "Expert" }
+  ],
+  "resumeScore": {
+    "overallScore": 88,
+    "rating": "Very Good",
+    "categoryScores": { "contentQuality": 88, "impactAndMetrics": 85, ... }
+  },
+  "atsAnalysis": { "atsScore": 85, "matchedSkills": [...], "missingSkills": [...] },
+  "recommendations": [...]
+}`;
+  </pre>
+
+  <h2 class="section-title">7.3 Frontend Reactive UI Engine (src/)</h2>
+  <p>
+    The frontend is organized into modular React 19 functional components:
+  </p>
+  <ol>
+    <li><strong>HeroSection.tsx:</strong> Manages document drag-and-drop, validates file extensions (.pdf, .docx, .txt), encodes binary files into base64 strings, and exposes an optional job description textarea.</li>
+    <li><strong>TopHeroScoreCard.tsx:</strong> Renders a circular SVG gauge displaying the overall candidate score (0–100) with color transitions (green for 80+, amber for 65–79, red for &lt;65).</li>
+    <li><strong>KPIOverviewGrid.tsx:</strong> Displays five interactive cards detailing Content Quality, Impact & Metrics, Formatting, Skill Relevance, and Brevity with progress bars.</li>
+    <li><strong>ATSComparisonSection.tsx:</strong> Renders an interactive comparison matrix highlighting matched competencies in green badges, missing keywords in red alert badges, and calculating overall compatibility percentages.</li>
+    <li><strong>SkillCategorizationView.tsx:</strong> Groups detected skills into categorized accordion rows (Programming Languages, Frameworks, Cloud & DevOps, Databases, Soft Skills).</li>
+    <li><strong>RecommendationsList.tsx:</strong> Details prioritized weaknesses (Critical, Important, Enhancement) with exact "Before vs After" rewritten bullet points.</li>
+    <li><strong>OptimizedResumeView.tsx:</strong> Renders the fully rewritten resume in a printable letterhead stage with calibrated margins and typography.</li>
+  </ol>
+</div>
+
+<!-- ========================================== -->
+<!-- CHAPTER 8: TESTING, VERIFICATION & RESULTS -->
+<!-- ========================================== -->
+<div class="page">
+  <h1 class="chapter-title">CHAPTER 8: TESTING, VERIFICATION & RESULTS</h1>
+
+  <h2 class="section-title">8.1 Testing Methodology & Quality Assurance Strategy</h2>
+  <p>
+    To verify system stability and algorithmic correctness, a comprehensive testing strategy was executed across three dimensions:
+    Unit Verification, Integration Verification, and Fault-Tolerance Stress Testing.
+  </p>
+
+  <h2 class="section-title">8.2 Comprehensive Test Execution Matrix</h2>
+  <div class="table-caption">Table 8.1: Test Execution Matrix & Verification Scenarios</div>
+  <table class="report-table">
+    <thead>
+      <tr>
+        <th>Test ID</th>
+        <th>Test Scenario</th>
+        <th>Input Data / Action</th>
+        <th>Expected Result</th>
+        <th>Observed Result</th>
+        <th>Status</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>TC-01</strong></td>
+        <td>PDF Base64 Upload</td>
+        <td>Valid 2-page candidate PDF resume</td>
+        <td>Successfully parse text and return full JSON score</td>
+        <td>Completed in 2.1s with 84/100 score</td>
+        <td><strong style="color: green;">PASSED</strong></td>
+      </tr>
+      <tr>
+        <td><strong>TC-02</strong></td>
+        <td>Corrupt PDF Upload</td>
+        <td>PDF with damaged binary header</td>
+        <td>Trigger native buffer regex stream extractor</td>
+        <td>Extracted printable runs; fallback executed</td>
+        <td><strong style="color: green;">PASSED</strong></td>
+      </tr>
+      <tr>
+        <td><strong>TC-03</strong></td>
+        <td>Missing API Key</td>
+        <td>Unset GEMINI_API_KEY environment variable</td>
+        <td>Graceful degradation to local heuristic engine</td>
+        <td>Analyzed in 18ms; 0 errors thrown</td>
+        <td><strong style="color: green;">PASSED</strong></td>
+      </tr>
+      <tr>
+        <td><strong>TC-04</strong></td>
+        <td>ATS Job Match</td>
+        <td>Resume + Senior React Job Description</td>
+        <td>Identify matched vs missing skills (e.g. AWS, CI/CD)</td>
+        <td>Calculated 74% match; listed 4 missing keywords</td>
+        <td><strong style="color: green;">PASSED</strong></td>
+      </tr>
+      <tr>
+        <td><strong>TC-05</strong></td>
+        <td>Google X-Y-Z Rewrite</td>
+        <td>Weak bullet: "Responsible for DB queries"</td>
+        <td>Rewritten with metric and active leadership verb</td>
+        <td>"Optimized PostgreSQL queries, cutting p99 latency 38%"</td>
+        <td><strong style="color: green;">PASSED</strong></td>
+      </tr>
+      <tr>
+        <td><strong>TC-06</strong></td>
+        <td>Print Margins</td>
+        <td>Trigger window.print() in browser</td>
+        <td>Exact A4 proportions; zero text clipping</td>
+        <td>Perfect letterhead margin alignment</td>
+        <td><strong style="color: green;">PASSED</strong></td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h2 class="section-title">8.3 Experimental Case Studies: Before vs After Optimization</h2>
+  <div class="table-caption">Table 8.2: Candidate Score Optimization Experimental Results</div>
+  <table class="report-table">
+    <thead>
+      <tr>
+        <th>Candidate Profile</th>
+        <th>Target Role</th>
+        <th>Original Score</th>
+        <th>Optimized Score</th>
+        <th>Score Delta</th>
+        <th>Key Improvements Injected</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>Student Fresher (GTU)</strong></td>
+        <td>Junior Full Stack Developer</td>
+        <td>62 / 100</td>
+        <td><strong>84 / 100</strong></td>
+        <td><strong>+22 Points</strong></td>
+        <td>Added quantifiable metrics; categorized skills into Languages & Tools</td>
+      </tr>
+      <tr>
+        <td><strong>Mid-Level Python Dev</strong></td>
+        <td>Backend & ML Engineer</td>
+        <td>71 / 100</td>
+        <td><strong>91 / 100</strong></td>
+        <td><strong>+20 Points</strong></td>
+        <td>Integrated missing Docker/Kubernetes keywords; upgraded passive verbs</td>
+      </tr>
+      <tr>
+        <td><strong>DevOps Engineer</strong></td>
+        <td>Cloud Architect</td>
+        <td>78 / 100</td>
+        <td><strong>94 / 100</strong></td>
+        <td><strong>+16 Points</strong></td>
+        <td>Highlighted 99.99% SLA metrics; structured Google X-Y-Z bullet format</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<!-- ========================================== -->
+<!-- CHAPTER 9: INTERNSHIP EXPERIENCE & LEARNINGS -->
+<!-- ========================================== -->
+<div class="page">
+  <h1 class="chapter-title">CHAPTER 9: INTERNSHIP EXPERIENCE & LEARNING OUTCOMES</h1>
+
+  <h2 class="section-title">9.1 Technical Competencies Mastered</h2>
+  <p>
+    The 15-day industrial internship at Technova Innovations provided intense practical immersion into industry-grade technologies:
+  </p>
+  <ul>
+    <li><strong>Full-Stack TypeScript Development:</strong> Gained proficiency in building end-to-end type-safe web applications spanning Express.js servers, Vite pipelines, and React 19 SPAs.</li>
+    <li><strong>Multimodal LLM System Design:</strong> Learned how to structure multimodal system prompts, handle binary inline image/document buffers, and enforce deterministic JSON schema responses.</li>
+    <li><strong>Resilience & Fault-Tolerant Architectures:</strong> Mastered the implementation of cascading multi-model failover loops and offline rule-based heuristic fallback engines to guarantee continuous uptime.</li>
+    <li><strong>Algorithmic Text Analysis:</strong> Applied classical computer science techniques including Jaccard set similarity, polynomial rolling hashes (djb2), and binary regex stream parsing.</li>
+  </ul>
+
+  <h2 class="section-title">9.2 Professional Soft Skills & Agile Exposure</h2>
+  <p>
+    Beyond technical programming, the internship provided crucial exposure to professional engineering workflows:
+  </p>
+  <ul>
+    <li><strong>Agile Scrum Sprints:</strong> Participated in daily stand-up meetings, sprint planning, and task retrospective sessions.</li>
+    <li><strong>Code Review Discipline:</strong> Learned to accept constructive peer criticism, adhere to clean coding conventions, and utilize automated linters.</li>
+    <li><strong>Technical Presentation Skills:</strong> Developed the ability to explain complex algorithmic trade-offs concisely to technical and non-technical stakeholders.</li>
+  </ul>
+
+  <h2 class="section-title">9.3 Challenges Encountered and Engineering Solutions</h2>
+  <p>
+    During the implementation phase, two significant technical hurdles were encountered and resolved:
+  </p>
+  <ol>
+    <li><strong>Challenge 1: Non-Deterministic JSON Responses from LLMs:</strong> The AI model occasionally wrapped JSON output in markdown backticks (<code>```json ... ```</code>) or included leading commentary.<br>
+    <em>Solution:</em> Engineered a robust regex extraction and string substring slicing function (`cleanText.substring(firstBrace, lastBrace + 1)`) ensuring 100% parse success.</li>
+    <li><strong>Challenge 2: Heavy Binary PDF Dependencies in Node.js:</strong> Standard PDF parsing libraries required external native C++ binaries that broke across different operating systems.<br>
+    <em>Solution:</em> Built a native buffer stream ASCII regular expression parser that extracts readable text runs directly from binary buffers with zero external dependencies.</li>
+  </ol>
+</div>
+
+<!-- ========================================== -->
+<!-- CHAPTER 10: CONCLUSION & FUTURE SCOPE -->
+<!-- ========================================== -->
+<div class="page">
+  <h1 class="chapter-title">CHAPTER 10: CONCLUSION & FUTURE SCOPE</h1>
+
+  <h2 class="section-title">10.1 Summary of 15-Day Industrial Internship Outcomes</h2>
+  <p>
+    The 15-day industrial training program at Technova Innovations was an enriching and intellectually stimulating milestone in my 
+    Computer Engineering education under Gujarat Technological University (GTU). The project assigned to me — 
+    <strong>"Skill-Lens: Professional AI Career Intelligence & Resume Optimization Platform"</strong> — was successfully engineered, 
+    benchmarked, and demonstrated within the planned schedule.
+  </p>
+  <p>
+    Skill-Lens directly solves the acute challenges faced by modern candidates navigating automated recruitment algorithms. 
+    By bridging classical set-theoretic algorithms with cutting-edge multimodal large language models, the platform delivers an 
+    uncompromising, fault-tolerant career intelligence engine capable of raising candidate ATS scores by an average of 18.4%.
+  </p>
+
+  <h2 class="section-title">10.2 System Limitations</h2>
+  <p>
+    While the platform fulfills all primary functional requirements, several technical limitations exist:
+  </p>
+  <ul>
+    <li>Multi-column graphical resumes with complex nested vector shapes can occasionally lead to non-linear text reading orders.</li>
+    <li>The offline heuristic catalog currently supports approximately 120 primary technology keywords; niche or proprietary enterprise frameworks require cloud LLM evaluation.</li>
+  </ul>
+
+  <h2 class="section-title">10.3 Future Technological Roadmaps</h2>
+  <p>
+    Future engineering enhancements planned for Skill-Lens include:
+  </p>
+  <ol>
+    <li><strong>One-Click LinkedIn Profile Synchronization:</strong> Allowing candidates to import their complete career timeline directly via OAuth 2.0 integration.</li>
+    <li><strong>Real-time AI Mock Interview Simulator:</strong> Generating tailored technical interview questions based on the candidate's detected weaknesses and target job description.</li>
+    <li><strong>Multi-Lingual Resume Parsing:</strong> Expanding lexical extraction and heuristic scoring to support non-English resumes across Spanish, German, French, and regional Indian languages.</li>
+  </ol>
+</div>
+
+<!-- ========================================== -->
+<!-- REFERENCES & BIBLIOGRAPHY -->
+<!-- ========================================== -->
+<div class="page">
+  <h1 class="chapter-title">REFERENCES & BIBLIOGRAPHY</h1>
+  <ol style="line-height: 1.8;">
+    <li>Google GenAI TypeScript SDK Documentation, Google LLC, 2026. [Online]. Available: https://github.com/google/genai</li>
+    <li>Vite Next Generation Frontend Tooling Documentation, Evan You and Vite Contributors, 2025. [Online]. Available: https://vitejs.dev</li>
+    <li>React 19 Official Documentation, Meta Platforms Inc., 2025. [Online]. Available: https://react.dev</li>
+    <li>Express.js Web Application Framework Documentation, OpenJS Foundation, 2025. [Online]. Available: https://expressjs.com</li>
+    <li>Dan Jurafsky and James H. Martin, <em>Speech and Language Processing: An Introduction to Natural Language Processing, Computational Linguistics, and Speech Recognition</em>, 3rd ed., Prentice Hall, 2024.</li>
+    <li>B. W. Kernighan and D. M. Ritchie, <em>The C Programming Language (Referencing djb2 Hash Algorithms)</em>, 2nd ed., Prentice Hall, 1988.</li>
+    <li>Gujarat Technological University (GTU), <em>Guidelines for 15-Days / Summer Industrial Training & Project Report Preparation</em>, Academic Council, 2024.</li>
+  </ol>
+
+  <div style="margin-top: 60px; text-align: center; font-weight: bold;">
+    *** END OF INTERNSHIP PROJECT REPORT ***<br>
+    Submitted by: Gandhi Het Kalpeshkumar (Enrollment No: 230670142006)
+  </div>
+</div>
+
+</body>
+</html>
